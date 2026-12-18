@@ -1,0 +1,539 @@
+{
+  "week": "2026-12-18",
+  "week_label": "Fr 18.12. – Fr 25.12.2026",
+  "profile": {
+    "display_name": "Kopf & Herz | Psychologie",
+    "bio": "Psychologie & Liebe, kurz erklärt 🧠❤️ Jeden Tag ein Aha – immer mit Quelle."
+  },
+  "posts": [
+    {
+      "id": "2026-12-18-spotlight",
+      "date": "2026-12-18",
+      "weekday": "Fr",
+      "time": "18:00",
+      "category": "Psychologie",
+      "topic": "Der Spotlight-Effekt",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Psychologie",
+          "title": "Niemand achtet so sehr auf dich, <em>wie du denkst.</em>",
+          "sub": "Der Spotlight-Effekt – entdeckt mit einem peinlichen T-Shirt."
+        },
+        {
+          "type": "text",
+          "label": "Das Experiment",
+          "title": "Ein Shirt, das keiner tragen wollte",
+          "body": "Studierende mussten mit einem T-Shirt in einen Raum voller Leute, das vorher als besonders peinlich bewertet worden war. Danach sollten sie schätzen, wie vielen es aufgefallen war."
+        },
+        {
+          "type": "stat",
+          "label": "Das Ergebnis",
+          "items": [
+            {
+              "value": "50 %",
+              "caption": "Geschätzt: So viele würden sich an das Shirt erinnern.",
+              "style": "strike"
+            },
+            {
+              "value": "25 %",
+              "caption": "Tatsächlich: So viele konnten es wirklich.",
+              "style": "accent"
+            }
+          ],
+          "note": "Werte gerundet."
+        },
+        {
+          "type": "text",
+          "label": "Nicht nur bei Peinlichem",
+          "title": "Auch bei Lieblingsshirts und in Diskussionen",
+          "body": "Mit einem Shirt, das die Leute mochten, passierte dasselbe. Und in Gesprächsrunden überschätzten sie, wie genau die anderen ihre Beiträge registrierten – gute wie schlechte."
+        },
+        {
+          "type": "text",
+          "label": "Warum?",
+          "title": "Du bist der Mittelpunkt deiner eigenen Welt",
+          "body": "Wir gehen von unserer eigenen Sicht aus und korrigieren zu wenig, wie wenig andere davon mitbekommen. Dabei stehen die gerade selbst im Mittelpunkt ihrer Welt."
+        },
+        {
+          "type": "tip",
+          "label": "Für den Alltag",
+          "body": "Gestolpert, versprochen, Fleck auf dem Pulli? Die meisten haben es gar nicht bemerkt. Atme durch und mach einfach weiter."
+        },
+        {
+          "type": "end",
+          "cta": "für mehr Psychologie, die im Alltag hilft.",
+          "source": "Gilovich, Medvec & Savitsky (2000), Journal of Personality and Social Psychology"
+        }
+      ],
+      "caption": "Du denkst, alle haben es gesehen? 👀 Wahrscheinlich nicht. Der Spotlight-Effekt zeigt, wie stark wir überschätzen, wie sehr andere auf uns achten. Wann hast du dich zuletzt ganz umsonst geschämt? 👇",
+      "hashtags": [
+        "#psychologie",
+        "#spotlighteffekt",
+        "#selbstbewusstsein",
+        "#psychologiefakten",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-19-beziehungskiller",
+      "date": "2026-12-19",
+      "weekday": "Sa",
+      "time": "18:00",
+      "category": "Beziehung",
+      "topic": "Die 4 Beziehungskiller nach Gottman",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beziehung",
+          "title": "4 Muster, die Beziehungen <em>kaputt machen</em>",
+          "sub": "Nach Paarforscher John Gottman – und was du stattdessen tun kannst."
+        },
+        {
+          "type": "pair",
+          "num": "1",
+          "title": "Kritik",
+          "problem": "Nicht die Beschwerde ist das Problem, sondern der Angriff auf die Person: „Du bist so egoistisch!“",
+          "fix": "Sanft anfangen: „Ich fühle … und ich brauche …“"
+        },
+        {
+          "type": "pair",
+          "num": "2",
+          "title": "Verachtung",
+          "problem": "Augenrollen, Sarkasmus, Spott. Laut Gottman das stärkste Warnsignal für eine spätere Scheidung.",
+          "fix": "Wertschätzung zur Gewohnheit machen: öfter sagen, was du am anderen magst."
+        },
+        {
+          "type": "pair",
+          "num": "3",
+          "title": "Rechtfertigung",
+          "problem": "„Das ist nicht meine Schuld – du machst doch immer …“ Wer sich nur verteidigt, schiebt den Ball zurück.",
+          "fix": "Verantwortung übernehmen, zumindest für einen Teil."
+        },
+        {
+          "type": "pair",
+          "num": "4",
+          "title": "Mauern",
+          "problem": "Abschalten, schweigen, rausgehen. Passiert oft, wenn einem alles zu viel wird.",
+          "fix": "Pause ansagen, mindestens 20 Minuten etwas Beruhigendes tun, dann weiterreden."
+        },
+        {
+          "type": "text",
+          "label": "Wichtig",
+          "title": "Streit ist nicht das Problem",
+          "body": "Auch glückliche Paare streiten. Entscheidend ist nicht, ob ihr streitet, sondern wie."
+        },
+        {
+          "type": "end",
+          "cta": "für mehr über Liebe und Beziehungen.",
+          "source": "John Gottman / The Gottman Institute: Die „Four Horsemen“ und ihre Gegenmittel"
+        }
+      ],
+      "caption": "Welches der 4 Muster kennst du von dir selbst? Ehrlich sein 😅 Kritik, Verachtung, Rechtfertigung und Mauern gelten in John Gottmans Paarforschung als echte Beziehungskiller – und zu jedem gibt es ein Gegenmittel. Speicher dir das für den nächsten Streit 📌",
+      "hashtags": [
+        "#beziehung",
+        "#partnerschaft",
+        "#liebe",
+        "#streiten",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-20-weihnachtsstreit",
+      "date": "2026-12-20",
+      "weekday": "So",
+      "time": "18:00",
+      "category": "Beziehung",
+      "topic": "Warum es an Weihnachten kracht",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Weihnachten",
+          "title": "Warum es an Weihnachten so oft <em>kracht</em> 🎄",
+          "sub": "Und wie ihr entspannt durch die Feiertage kommt."
+        },
+        {
+          "type": "stat",
+          "label": "Umfrage",
+          "items": [
+            {
+              "value": "24 %",
+              "caption": "der Deutschen streiten an Weihnachten immer oder gelegentlich.",
+              "style": "accent"
+            }
+          ],
+          "note": "Also rund jeder Vierte – ausgerechnet beim Fest der Liebe."
+        },
+        {
+          "type": "text",
+          "label": "Mit wem?",
+          "title": "Meistens mit den Liebsten",
+          "body": "Wer streitet, gerät am häufigsten mit Partner oder Partnerin aneinander (36 %) – dicht gefolgt von den eigenen Eltern (35 %)."
+        },
+        {
+          "type": "text",
+          "label": "Streitthema Nr. 1",
+          "title": "Der Ablauf der Feiertage",
+          "body": "Wer wann wohin fährt, wer kocht, wann gegessen wird: Bei 34 % geht es um die Organisation. Danach folgen Beziehungsprobleme (25 %) und die Aufgabenverteilung (19 %)."
+        },
+        {
+          "type": "text",
+          "label": "Warum gerade jetzt?",
+          "title": "Hohe Erwartungen, kein Ausweichen",
+          "body": "Alles soll perfekt und harmonisch sein. Gleichzeitig sitzt man stundenlang mit Menschen zusammen, denen man sonst gut aus dem Weg gehen kann."
+        },
+        {
+          "type": "list",
+          "label": "So bleibt’s friedlich",
+          "items": [
+            "Ablauf vorher klar absprechen",
+            "Aufgaben fair verteilen",
+            "Heikle Themen bewusst parken",
+            "Ein Time-out-Zeichen vereinbaren",
+            "Zwischendurch an die frische Luft"
+          ]
+        },
+        {
+          "type": "end",
+          "cta": "und schick das deiner Familie. 😉",
+          "source": "YouGov-Umfrage mit 2.021 Befragten (Dezember 2019); AOK-Interview mit Prof. Peter Kaiser"
+        }
+      ],
+      "caption": "Mit wem kracht’s bei euch am ehesten – Partner oder Eltern? 👀 Rund jeder Vierte streitet an Weihnachten, Streitthema Nr. 1 ist der Ablauf der Feiertage. Hier sind die Gründe und 5 Tipps für entspannte Tage 🎄",
+      "hashtags": [
+        "#weihnachten",
+        "#familie",
+        "#streit",
+        "#beziehung",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-21-zuwendung",
+      "date": "2026-12-21",
+      "weekday": "Mo",
+      "time": "18:00",
+      "category": "Beziehung",
+      "topic": "Zuwendungsangebote (Bids)",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beziehung",
+          "title": "Diese Kleinigkeit unterscheidet Paare, die <em>zusammenbleiben</em>",
+          "sub": "Es geht um kleine Zuwendungsangebote – und wie du darauf reagierst."
+        },
+        {
+          "type": "text",
+          "label": "Was ist das?",
+          "title": "Ein kleiner Versuch, Nähe herzustellen",
+          "body": "„Schau mal, der Sonnenuntergang!“ Ein Lächeln, eine Frage, eine Bitte um Rat. Paarforscher John Gottman nennt das „Bids“: Angebote für Verbindung."
+        },
+        {
+          "type": "list",
+          "label": "Du hast 3 Möglichkeiten",
+          "items": [
+            "Hinwenden: „Oh, zeig mal!“",
+            "Abwenden: nicht reagieren, weiter aufs Handy schauen",
+            "Dagegen: „Siehst du nicht, dass ich beschäftigt bin?“"
+          ]
+        },
+        {
+          "type": "stat",
+          "label": "Die Studie",
+          "items": [
+            {
+              "value": "86 %",
+              "caption": "So oft wandten sich Paare einander zu, die 6 Jahre nach der Hochzeit noch verheiratet waren.",
+              "style": "accent"
+            },
+            {
+              "value": "33 %",
+              "caption": "So oft bei Paaren, die sich in der Zeit scheiden ließen.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Das Gemeine",
+          "title": "Übersehen ist schlimmer als Nein sagen",
+          "body": "Wer immer wieder ins Leere läuft, macht irgendwann weniger Angebote – oder sucht die Aufmerksamkeit woanders."
+        },
+        {
+          "type": "tip",
+          "label": "Probier’s heute aus",
+          "body": "Achte einen Abend lang auf die kleinen Sätze deines Partners. Handy weg und hinwenden – auch wenn es nur ein „Echt? Erzähl!“ ist."
+        },
+        {
+          "type": "end",
+          "cta": "für mehr über Liebe und Beziehungen.",
+          "source": "John Gottman & Janice Driver, Studie mit frisch verheirateten Paaren; The Gottman Institute"
+        }
+      ],
+      "caption": "Wie oft reagierst du wirklich, wenn dein Partner sagt: „Schau mal!“? 👀 86 % zu 33 % – so groß war der Unterschied zwischen Paaren, die zusammengeblieben sind, und denen, die sich haben scheiden lassen. Markier jemanden, der das sehen sollte 😉",
+      "hashtags": [
+        "#beziehung",
+        "#liebe",
+        "#partnerschaft",
+        "#gottman",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-22-pratfall",
+      "date": "2026-12-22",
+      "weekday": "Di",
+      "time": "18:00",
+      "category": "Psychologie",
+      "topic": "Der Pratfall-Effekt",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Psychologie",
+          "title": "Warum kleine Patzer dich <em>sympathischer</em> machen",
+          "sub": "Der Pratfall-Effekt – entdeckt mit einer Tasse Kaffee."
+        },
+        {
+          "type": "text",
+          "label": "Das Experiment, 1966",
+          "title": "Ein Quiz-Bewerber auf Tonband",
+          "body": "48 Studenten hörten die Aufnahme eines Kandidaten für eine Quizshow. In einer Version beantwortete er 92 % der Fragen richtig, in der anderen nur 30 %."
+        },
+        {
+          "type": "text",
+          "label": "Dann der Patzer",
+          "title": "Scheppern. „Oh nein, mein neuer Anzug!“",
+          "body": "Am Ende mancher Aufnahmen kippte sich der Kandidat Kaffee über den Anzug. Danach sollten die Zuhörer sagen, wie sympathisch sie ihn fanden."
+        },
+        {
+          "type": "text",
+          "label": "Das Ergebnis",
+          "title": "Der Top-Kandidat gewann, der Durchschnitt verlor",
+          "body": "Nach dem Missgeschick wirkte der kompetente Kandidat sympathischer. Der durchschnittliche wirkte dagegen noch unsympathischer."
+        },
+        {
+          "type": "text",
+          "label": "Warum?",
+          "title": "Perfekt wirkt distanziert",
+          "body": "Wer fehlerlos erscheint, wirkt schnell unnahbar. Ein kleiner Patzer macht ihn menschlich – und damit sympathisch."
+        },
+        {
+          "type": "tip",
+          "label": "Aber Vorsicht",
+          "body": "Das klappt nur, wenn man dich sonst als kompetent erlebt. Bei großen Fehlern kippt der Effekt. Und: In der Originalstudie wurden nur Männer befragt."
+        },
+        {
+          "type": "end",
+          "cta": "für mehr Psychologie, die im Alltag hilft.",
+          "source": "Aronson, Willerman & Floyd (1966), Psychonomic Science"
+        }
+      ],
+      "caption": "Schon mal vor Publikum was umgekippt? 😅 Gute Nachricht: Wenn du sonst souverän wirkst, macht dich das sogar sympathischer. Das nennt sich Pratfall-Effekt. Was war dein peinlichster Patzer? 👇",
+      "hashtags": [
+        "#psychologie",
+        "#pratfalleffekt",
+        "#sympathie",
+        "#psychologiefakten",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-23-36fragen",
+      "date": "2026-12-23",
+      "weekday": "Mi",
+      "time": "18:00",
+      "category": "Beziehung",
+      "topic": "36 Fragen, die Nähe schaffen",
+      "status": "wartet auf Freigabe",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beziehung",
+          "title": "36 Fragen, die Menschen <em>näher</em> bringen",
+          "sub": "Perfekt für die Feiertage – mit Partner, Familie oder Freunden."
+        },
+        {
+          "type": "text",
+          "label": "Die Studie, 1997",
+          "title": "45 Minuten Fragen statt Smalltalk",
+          "body": "Der Psychologe Arthur Aron ließ einander fremde Studierende 36 Fragen stellen, in drei Runden zu je 15 Minuten. Jede Runde wurde persönlicher."
+        },
+        {
+          "type": "text",
+          "label": "Das Ergebnis",
+          "title": "Spürbar mehr Nähe",
+          "body": "Danach fühlten sich die Paare einander deutlich näher als Paare, die nur Smalltalk-Fragen beantwortet hatten."
+        },
+        {
+          "type": "list",
+          "label": "Runde 1 – zum Warmwerden",
+          "items": [
+            "Wie sähe ein perfekter Tag für dich aus?",
+            "Wann hast du zuletzt für dich allein gesungen? Und für jemand anderen?"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "Runde 3 – jetzt wird’s tief",
+          "items": [
+            "Was sollte ich über dich wissen, wenn wir enge Freunde werden?",
+            "Erzähl mir von einem persönlichen Problem – und frag mich, wie ich damit umgehen würde."
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Das Überraschende",
+          "title": "Gleiche Meinung? Egal",
+          "body": "In weiteren Durchgängen spielte es keine Rolle, ob die beiden bei wichtigen Themen übereinstimmten oder ob man ihnen gesagt hatte, dass sie sich mögen würden. Die Nähe entstand trotzdem."
+        },
+        {
+          "type": "tip",
+          "label": "Für die Feiertage",
+          "body": "Klappt nicht nur beim Daten: Probiert es mit Partner, Geschwistern oder Freunden. Wichtig: abwechselnd antworten und wirklich zuhören."
+        },
+        {
+          "type": "end",
+          "cta": "und schreib, welche Frage du als Erstes stellen würdest. 👇",
+          "source": "Aron, Melinat, Aron, Vallone & Bator (1997), Personality and Social Psychology Bulletin"
+        }
+      ],
+      "caption": "Über die Feiertage mal raus aus dem Smalltalk? 🎄 Mit diesen Fragen fühlten sich sogar Fremde nach 45 Minuten deutlich näher. Welche würdest du als Erstes stellen? 👇",
+      "hashtags": [
+        "#beziehung",
+        "#36fragen",
+        "#nähe",
+        "#psychologie",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-24-schenken",
+      "date": "2026-12-24",
+      "weekday": "Do",
+      "time": "10:00",
+      "category": "Psychologie",
+      "topic": "Warum Schenken glücklich macht",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Heiligabend 🎁",
+          "title": "Warum Schenken <em>glücklicher</em> macht als Beschenktwerden",
+          "sub": "Was ein Experiment mit 5 und 20 Dollar zeigt."
+        },
+        {
+          "type": "text",
+          "label": "Das Experiment",
+          "title": "Geld am Morgen, Frage am Abend",
+          "body": "Forschende gaben Menschen morgens 5 oder 20 Dollar. Die einen sollten es für sich ausgeben, die anderen für jemand anderen oder für einen guten Zweck."
+        },
+        {
+          "type": "text",
+          "label": "Das Ergebnis",
+          "title": "Wer für andere ausgab, war glücklicher",
+          "body": "Am Abend fühlten sich die, die das Geld für andere ausgegeben hatten, deutlich glücklicher als die, die es für sich selbst ausgegeben hatten."
+        },
+        {
+          "type": "text",
+          "label": "Das Überraschende",
+          "title": "Der Betrag war egal",
+          "body": "Ob 5 oder 20 Dollar, spielte keine Rolle. Entscheidend war nur, für wen das Geld ausgegeben wurde."
+        },
+        {
+          "type": "text",
+          "label": "Und trotzdem …",
+          "title": "… liegen die meisten falsch",
+          "body": "Fragt man Menschen vorher, tippen viele: Das Geld für mich selbst auszugeben, würde mich glücklicher machen."
+        },
+        {
+          "type": "tip",
+          "label": "Für heute Abend",
+          "body": "Es muss nicht teuer sein. Schon eine kleine Geste für jemand anderen kann dir selbst richtig guttun."
+        },
+        {
+          "type": "end",
+          "cta": "und frohe Weihnachten! 🎄",
+          "source": "Dunn, Aknin & Norton (2008), Science"
+        }
+      ],
+      "caption": "Frohe Weihnachten 🎄 Kleiner Fakt für heute Abend: Laut einer Studie im Fachjournal Science macht es glücklicher, Geld für andere auszugeben als für sich selbst – und der Betrag spielte dabei keine Rolle. Wem hast du dieses Jahr eine Freude gemacht? 🎁",
+      "hashtags": [
+        "#weihnachten",
+        "#schenken",
+        "#glück",
+        "#psychologie",
+        "#kopfundherz"
+      ]
+    },
+    {
+      "id": "2026-12-25-bindungsstile",
+      "date": "2026-12-25",
+      "weekday": "Fr",
+      "time": "11:00",
+      "category": "Beziehung",
+      "topic": "Bindungsstile",
+      "status": "freigegeben",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beziehung",
+          "title": "Welcher <em>Bindungstyp</em> bist du?",
+          "sub": "Sicher, ängstlich oder vermeidend – und was das über deine Liebe verrät."
+        },
+        {
+          "type": "text",
+          "label": "Die Idee",
+          "title": "Wie wir lieben, folgt oft Mustern",
+          "body": "1987 übertrugen zwei Forschende die Bindungstheorie aus der Kindheit auf Paarbeziehungen. Ihr Gedanke: Frühe Erfahrungen prägen, wie wir Nähe erleben."
+        },
+        {
+          "type": "text",
+          "label": "Typ 1 · 56 %",
+          "title": "Sicher",
+          "body": "Nähe fühlt sich gut an, Vertrauen fällt leicht. In der ersten großen Umfrage dazu ordnete sich gut die Hälfte hier ein."
+        },
+        {
+          "type": "text",
+          "label": "Typ 2 · 20 %",
+          "title": "Ängstlich",
+          "body": "Wünscht sich viel Nähe, macht sich aber oft Sorgen, ob der andere genauso fühlt."
+        },
+        {
+          "type": "text",
+          "label": "Typ 3 · 24 %",
+          "title": "Vermeidend",
+          "body": "Wird unruhig, wenn es zu nah wird, und braucht viel Freiraum."
+        },
+        {
+          "type": "text",
+          "label": "Später kam dazu",
+          "title": "Ängstlich-vermeidend",
+          "body": "Wünscht sich Nähe und hat gleichzeitig Angst davor. Diesen vierten Typ beschrieben Forschende erst einige Jahre später."
+        },
+        {
+          "type": "tip",
+          "label": "Die gute Nachricht",
+          "body": "Bindungsstile sind keine Schublade fürs Leben. Schon die Forschenden betonten: Spätere Beziehungen können sie verändern."
+        },
+        {
+          "type": "end",
+          "cta": "und schreib in die Kommentare: Welcher Typ bist du? 👇",
+          "source": "Hazan & Shaver (1987), Journal of Personality and Social Psychology; Bartholomew (1990)"
+        }
+      ],
+      "caption": "Sicher, ängstlich oder vermeidend – erkennst du dich wieder? Schreib deinen Typ in die Kommentare 👇 Wichtig: Das ist keine Diagnose, sondern ein Denkanstoß.",
+      "hashtags": [
+        "#bindungsstil",
+        "#beziehung",
+        "#liebe",
+        "#psychologie",
+        "#kopfundherz"
+      ]
+    }
+  ]
+}
