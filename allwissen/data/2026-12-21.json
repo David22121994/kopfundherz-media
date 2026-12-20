@@ -35,6 +35,33 @@
       "metricool_id": 477415179
     },
     {
+      "id": "2026-12-20-lichtreise",
+      "type": "video",
+      "video_id": "light",
+      "duration": 27,
+      "date": "2026-12-20",
+      "weekday": "So",
+      "time": "21:35",
+      "topic": "Wie lange Licht durchs All reist",
+      "status": "online",
+      "caption": "Wenn du zur Sonne schaust, siehst du sie so, wie sie vor 8 Minuten und 20 Sekunden war ☀️ Licht ist zwar das Schnellste, was es gibt, aber das Weltall ist riesig: Vom Mond braucht es 1,3 Sekunden, von der Sonne bis zum Neptun rund 4 Stunden und vom nächsten Stern 4,25 Jahre. Je weiter du hinausschaust, desto tiefer blickst du in die Vergangenheit 🔭\n\nQuellen: NASA, Smithsonian, AMNH",
+      "hashtags": [
+        "#lichtgeschwindigkeit",
+        "#weltall",
+        "#physik",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA: Licht vom Mond zur Erde 1,3 s; Sonne–Jupiter 43 min; Proxima Centauri 4,25 Lichtjahre",
+        "Smithsonian: Licht von der Sonne zur Erde 8 min 20 s",
+        "AMNH: Neptun rund 4 Lichtstunden von der Sonne"
+      ],
+      "tiktok_title": "Du siehst die Sonne, wie sie vor 8 Minuten war ☀️",
+      "tiktok_url": "https://www.tiktok.com/@AllWissen/video/7721487394695874582",
+      "metricool_id": 477470536
+    },
+    {
       "id": "2026-12-22-winzige-erde",
       "type": "carousel",
       "date": "2026-12-22",
@@ -167,31 +194,6 @@
           "source": "NASA (Planeten, Sonne, Beteigeuze); Stanford Solar Center"
         }
       ]
-    },
-    {
-      "id": "2026-12-23-lichtreise",
-      "type": "video",
-      "video_id": "light",
-      "duration": 27,
-      "date": "2026-12-23",
-      "weekday": "Mi",
-      "time": "18:00",
-      "topic": "Wie lange Licht durchs All reist",
-      "status": "wartet",
-      "caption": "Wenn du zur Sonne schaust, siehst du sie so, wie sie vor 8 Minuten und 20 Sekunden war ☀️ Licht ist zwar das Schnellste, was es gibt, aber das Weltall ist riesig: Vom Mond braucht es 1,3 Sekunden, von der Sonne bis zum Neptun rund 4 Stunden und vom nächsten Stern 4,25 Jahre. Je weiter du hinausschaust, desto tiefer blickst du in die Vergangenheit 🔭\n\nQuellen: NASA, Smithsonian, AMNH",
-      "hashtags": [
-        "#lichtgeschwindigkeit",
-        "#weltall",
-        "#physik",
-        "#wissen",
-        "#allwissen"
-      ],
-      "sources": [
-        "NASA: Licht vom Mond zur Erde 1,3 s; Sonne–Jupiter 43 min; Proxima Centauri 4,25 Lichtjahre",
-        "Smithsonian: Licht von der Sonne zur Erde 8 min 20 s",
-        "AMNH: Neptun rund 4 Lichtstunden von der Sonne"
-      ],
-      "tiktok_title": "Du siehst die Sonne, wie sie vor 8 Minuten war ☀️"
     },
     {
       "id": "2026-12-24-fussball-sonne",
