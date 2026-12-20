@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000}
+canvas{display:block}
+.pre{position:absolute;left:-9999px;top:0}
+.f1{font-family:'Inter Display';font-weight:800}
+.f2{font-family:'Inter';font-weight:500}
+.f3{font-family:'Inter';font-weight:700}
+.f4{font-family:'Inter';font-weight:600}
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div class="pre"><span class="f1">Aa</span><span class="f2">Aa</span><span class="f3">Aa</span><span class="f4">Aa</span><span>☀️🌍</span></div>
+<script>
+/* AllWissen – animierte TikTok-Videos (1080x1920). Jede Szene ist eine Funktion der Zeit t (Sekunden).
+   Aufruf: video.html?v=<solstice|light|zoom>&brand=<Name>  ·  renderFrame(t) zeichnet ein Bild. */
+const P = new URLSearchParams(location.search);
+const VID = P.get('v') || 'solstice';
+const BRAND = P.get('brand') || 'AllWissen';
+const W = 1080, H = 1920;
+const c = document.getElementById('c');
+const g = c.getContext('2d');
+const GOLD = '#FFC55C', BLUE = '#6FB7FF', VIOLET = '#8E7BFF', TEAL = '#45D0C9', WHITE = '#F5F7FF', RED = '#FF8A65', DIM = 'rgba(245,247,255,0.72)';
+const TAU = Math.PI * 2;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const sm = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const lerp = (a, b, x) => a + (b - a) * x;
+const inout = (t, a, b, fi = 0.5, fo = 0.45) => sm(seg(t, a, a + fi)) * (1 - sm(seg(t, b - fo, b)));
+function rnd(seed) { let s = seed % 2147483647; if (s <= 0) s += 2147483646; return () => (s = s * 16807 % 2147483647, (s - 1) / 2147483646); }
+
+/* ---------- Hintergrund ---------- */
+const R0 = rnd(7);
+const STARS = Array.from({length: 560}, () => ({x: R0() * W, y: R0() * H, r: Math.pow(R0(), 3) * 2.3 + 0.4, a: R0() * 0.6 + 0.3, p: R0() * TAU, d: R0()}));
+function neb(x, y, r, col) {
+  const gr = g.createRadialGradient(x, y, 0, x, y, r);
+  gr.addColorStop(0, col); gr.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r);
+}
+function background(t, starAlpha = 1) {
+  const gr = g.createRadialGradient(W * 0.5, H * 0.42, 40, W * 0.5, H * 0.5, H * 0.78);
+  gr.addColorStop(0, '#121b42'); gr.addColorStop(0.55, '#080c22'); gr.addColorStop(1, '#020309');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  neb(W * 0.15, H * 0.2, 560, 'rgba(142,123,255,0.11)');
+  neb(W * 0.88, H * 0.72, 640, 'rgba(69,208,201,0.075)');
+  for (const s of STARS) {
+    const y = (s.y + t * 5 * s.d) % H;
+    g.globalAlpha = starAlpha * s.a * (0.72 + 0.28 * Math.sin(t * 1.6 + s.p));
+    g.fillStyle = '#fff'; g.beginPath(); g.arc(s.x, y, s.r, 0, TAU); g.fill();
+  }
+  g.globalAlpha = 1;
+}
+
+/* ---------- Text ---------- */
+function wrap(str, font, maxW) {
+  g.font = font; const words = str.split(' '); const lines = []; let cur = '';
+  for (const w of words) { const test = cur ? cur + ' ' + w : w; if (g.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; } else cur = test; }
+  if (cur) lines.push(cur); return lines;
+}
+/* Zeichnet Text ab Oberkante y. hl = Wörter in Gold. Gibt die Unterkante zurück. */
+function txt(str, o) {
+  const size = o.size || 80, fam = o.family || 'Inter Display', wt = o.weight || 800;
+  const font = `${wt} ${size}px "${fam}"`;
+  const maxW = o.maxW || 814, lh = (o.lh || 1.1) * size, x = o.x ?? 96;
+  const lines = wrap(str, font, maxW);
+  g.save(); g.globalAlpha = clamp(o.alpha ?? 1); g.font = font; g.textBaseline = 'alphabetic';
+  let y = o.y;
+  for (const ln of lines) {
+    y += lh;
+    const base = y - lh * 0.24;
+    if (o.align === 'center') { g.textAlign = 'center'; g.fillStyle = o.color || WHITE; g.fillText(ln, W / 2, base); continue; }
+    if (o.align === 'right') { g.textAlign = 'right'; g.fillStyle = o.color || WHITE; g.fillText(ln, x, base); continue; }
+    let cx = x;
+    for (const w of ln.split(' ')) {
+      const isHl = o.hl && o.hl.some(h => w.replace(/[.,!?:]/g, '') === h.replace(/[.,!?:]/g, ''));
+      g.fillStyle = isHl ? (o.hlColor || GOLD) : (o.color || WHITE);
+      g.fillText(w, cx, base); cx += g.measureText(w + ' ').width;
+    }
+  }
+  g.restore(); return y;
+}
+function pill(label, x, y, a, col = GOLD) {
+  g.save(); g.globalAlpha = clamp(a); g.font = '700 32px "Inter"';
+  const w = g.measureText(label).width + 56;
+  g.fillStyle = col; g.beginPath(); g.roundRect(x, y, w, 58, 29); g.fill();
+  g.fillStyle = '#0B1026'; g.textBaseline = 'middle'; g.fillText(label, x + 28, y + 31);
+  g.restore();
+}
+function logo(x, y, r, a = 1) {
+  g.save(); g.globalAlpha = clamp(a);
+  const rot = -20 * Math.PI / 180, rx = r * 1.8, ry = r * 0.46, lw = Math.max(2, r * 0.14);
+  g.lineCap = 'round'; g.strokeStyle = 'rgba(245,247,255,0.94)'; g.lineWidth = lw;
+  g.beginPath(); g.ellipse(x, y, rx, ry, rot, Math.PI, 2 * Math.PI); g.stroke();
+  const gr = g.createLinearGradient(x - r, y - r, x + r, y + r);
+  gr.addColorStop(0, GOLD); gr.addColorStop(1, BLUE);
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill();
+  g.save(); g.beginPath(); g.arc(x, y, r, 0, TAU); g.clip();
+  g.strokeStyle = 'rgba(11,16,48,0.5)'; g.lineWidth = lw + r * 0.15;
+  g.beginPath(); g.ellipse(x, y, rx, ry, rot, 0, Math.PI); g.stroke(); g.restore();
+  g.strokeStyle = 'rgba(245,247,255,0.94)'; g.lineWidth = lw;
+  g.beginPath(); g.ellipse(x, y, rx, ry, rot, 0, Math.PI); g.stroke();
+  g.restore();
+}
+function brand(a = 1) {
+  logo(118, 262, 20, a * 0.95);
+  g.save(); g.globalAlpha = clamp(a * 0.92); g.font = '700 36px "Inter"'; g.fillStyle = WHITE; g.textBaseline = 'middle';
+  g.fillText(BRAND, 158, 264); g.restore();
+}
+function endCard(t, t0, cta, source) {
+  const a = sm(seg(t, t0, t0 + 0.6));
+  if (a <= 0) return;
+  g.save(); g.globalAlpha = a * 0.55; g.fillStyle = '#02030a'; g.fillRect(0, 0, W, H); g.restore();
+  const off = (1 - eo(seg(t, t0, t0 + 0.8))) * 40;
+  logo(170, 640 + off, 64, a);
+  let y = txt('Folg ' + BRAND, {y: 760 + off, size: 104, alpha: a, hl: [BRAND]});
+  y = txt(cta, {y: y + 10, size: 48, family: 'Inter', weight: 600, alpha: a, lh: 1.32});
+  g.save(); g.globalAlpha = a * 0.5; g.fillStyle = WHITE; g.fillRect(96, y + 60, 814, 2); g.restore();
+  txt('QUELLE', {y: y + 84, size: 26, family: 'Inter', weight: 700, alpha: a * 0.7});
+  txt(source, {y: y + 120, size: 32, family: 'Inter', weight: 500, color: DIM, alpha: a, lh: 1.38});
+}
+function sunGlow(x, y, r, a = 1) {
+  g.save(); g.globalAlpha = clamp(a);
+  neb(x, y, r * 3.2, 'rgba(255,197,92,0.35)');
+  const gr = g.createRadialGradient(x - r * 0.25, y - r * 0.25, r * 0.1, x, y, r);
+  gr.addColorStop(0, '#FFF3C4'); gr.addColorStop(0.6, '#FFD36B'); gr.addColorStop(1, '#FFAA3B');
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill();
+  g.restore();
+}
+function earth(x, y, r, sunDir = Math.PI, a = 1) {
+  g.save(); g.globalAlpha = clamp(a);
+  neb(x, y, r * 1.6, 'rgba(111,183,255,0.25)');
+  const gr = g.createRadialGradient(x - r * 0.3, y - r * 0.3, r * 0.1, x, y, r);
+  gr.addColorStop(0, '#8FD0FF'); gr.addColorStop(0.7, '#2F7BD8'); gr.addColorStop(1, '#174A93');
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill();
+  // Nachtseite (von der Sonne abgewandt)
+  g.save(); g.beginPath(); g.arc(x, y, r, 0, TAU); g.clip();
+  g.translate(x, y); g.rotate(sunDir + Math.PI);
+  const sh = g.createLinearGradient(-r * 0.15, 0, r, 0);
+  sh.addColorStop(0, 'rgba(2,6,20,0)'); sh.addColorStop(0.25, 'rgba(2,6,20,0.72)'); sh.addColorStop(1, 'rgba(2,6,20,0.85)');
+  g.fillStyle = sh; g.fillRect(-r * 0.15, -r, r * 1.2, r * 2);
+  g.restore();
+  g.restore();
+}
+
+/* ---------- Video 1: Wintersonnenwende ---------- */
+function solstice(t) {
+  background(t);
+  brand(sm(seg(t, 0.1, 0.7)) * (1 - sm(seg(t, 22.0, 22.5))));
+  // A: Hook
+  let a = inout(t, 0.2, 4.7);
+  if (a > 0) {
+    const off = (1 - eo(seg(t, 0.2, 0.9))) * 40;
+    pill('WINTERSONNENWENDE', 96, 540 + off, a);
+    let y = txt('Heute ist der kürzeste Tag des Jahres.', {y: 620 + off, size: 120, alpha: a, hl: ['kürzeste']});
+    txt('Montag, 21. Dezember · Sonnenwende um 21:50 Uhr', {y: y + 24, size: 44, family: 'Inter', weight: 600, color: DIM, alpha: a * sm(seg(t, 0.9, 1.5))});
+    sunGlow(540, 1560 + (1 - eo(seg(t, 0.4, 2.2))) * 200, 120, a * 0.9);
+  }
+  // B: Umlaufbahn mit geneigter Achse
+  const b = inout(t, 4.5, 12.6);
+  if (b > 0) {
+    txt('Schuld ist die schiefe Erdachse: Sie ist um 23,4° geneigt.', {y: 360, size: 74, alpha: b * sm(seg(t, 4.7, 5.3)), hl: ['23,4°']});
+    const cx = 540, cy = 1080, rx = 390, ry = 170;
+    g.save(); g.globalAlpha = b * 0.6; g.strokeStyle = 'rgba(245,247,255,0.4)'; g.lineWidth = 3; g.setLineDash([10, 14]);
+    g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, TAU); g.stroke(); g.restore();
+    const p = sm(seg(t, 5.4, 10.4));
+    const th = Math.PI - p * Math.PI;              // Juni (links) -> vorne herum -> Dezember (rechts)
+    const ex = cx + rx * Math.cos(th), ey = cy + ry * Math.sin(th);
+    const drawEarth = () => {
+      const er = 56, sunDir = Math.atan2(cy - ey, cx - ex);
+      earth(ex, ey, er, sunDir, b);
+      const tilt = 23.4 * Math.PI / 180;
+      const dx = Math.sin(tilt), dy = -Math.cos(tilt);
+      g.save(); g.globalAlpha = b;
+      g.strokeStyle = 'rgba(245,247,255,0.35)'; g.lineWidth = 2; g.setLineDash([6, 8]);
+      g.beginPath(); g.moveTo(ex, ey + 90); g.lineTo(ex, ey - 104); g.stroke(); g.setLineDash([]);
+      g.strokeStyle = WHITE; g.lineWidth = 5;
+      g.beginPath(); g.moveTo(ex - dx * 92, ey - dy * 92); g.lineTo(ex + dx * 106, ey + dy * 106); g.stroke();
+      g.strokeStyle = GOLD; g.lineWidth = 4;
+      g.beginPath(); g.arc(ex, ey, 84, -Math.PI / 2, -Math.PI / 2 + tilt); g.stroke();
+      g.font = '700 32px "Inter"'; g.fillStyle = GOLD; g.textAlign = 'right'; g.fillText('23,4°', ex - 14, ey - 112); g.textAlign = 'left';
+      g.font = '700 28px "Inter"'; g.fillStyle = WHITE; g.fillText('N', ex + dx * 118 + 4, ey + dy * 118 + 4);
+      g.restore();
+    };
+    if (Math.sin(th) < 0) drawEarth();
+    sunGlow(cx, cy, 82, b);
+    if (Math.sin(th) >= 0) drawEarth();
+    // Beschriftungen Juni / Dezember
+    g.save(); g.font = '700 34px "Inter"'; g.textAlign = 'center';
+    g.globalAlpha = b * (1 - sm(seg(t, 6.4, 7.0))); g.fillStyle = WHITE; g.fillText('Juni', cx - rx, cy + 150);
+    g.globalAlpha = b * sm(seg(t, 10.0, 10.6)); g.fillStyle = GOLD; g.fillText('Dezember', cx + rx - 20, cy + 150);
+    g.restore();
+    txt('Im Dezember zeigt die Nordhalbkugel von der Sonne weg.', {y: 1300, size: 52, family: 'Inter', weight: 700, alpha: b * sm(seg(t, 10.4, 11.0)), lh: 1.25});
+  }
+  // C: Sonnenstand mittags (Mitte Deutschlands)
+  const cc = inout(t, 12.4, 18.9);
+  if (cc > 0) {
+    txt('Mittags steht die Sonne jetzt nur 16° hoch.', {y: 360, size: 80, alpha: cc * sm(seg(t, 12.6, 13.2)), hl: ['16°']});
+    const hy = 1260, ox = 190;
+    g.save(); g.globalAlpha = cc;
+    const gg = g.createLinearGradient(0, hy, 0, hy + 220); gg.addColorStop(0, 'rgba(30,45,80,0.9)'); gg.addColorStop(1, 'rgba(5,8,20,0)');
+    g.fillStyle = gg; g.fillRect(60, hy, 960, 220);
+    g.strokeStyle = 'rgba(245,247,255,0.6)'; g.lineWidth = 3; g.beginPath(); g.moveTo(80, hy); g.lineTo(1000, hy); g.stroke();
+    // Beobachter
+    g.fillStyle = WHITE; g.beginPath(); g.arc(ox, hy - 62, 14, 0, TAU); g.fill();
+    g.fillRect(ox - 5, hy - 46, 10, 46);
+    // Juni-Strahl (63°)
+    const jA = 63 * Math.PI / 180, L = 700;
+    const jx = ox + L * Math.cos(jA), jy = hy - L * Math.sin(jA);
+    const pj = sm(seg(t, 13.4, 14.4));
+    g.setLineDash([12, 12]); g.strokeStyle = 'rgba(245,247,255,0.45)'; g.lineWidth = 3;
+    g.beginPath(); g.moveTo(ox, hy - 40); g.lineTo(lerp(ox, jx, pj), lerp(hy - 40, jy, pj)); g.stroke(); g.setLineDash([]);
+    g.restore();
+    sunGlow(jx, jy, 34, cc * pj * 0.45);
+    g.save(); g.globalAlpha = cc * pj; g.font = '700 36px "Inter"'; g.fillStyle = DIM; g.fillText('Juni: 63°', jx + 50, jy + 12); g.restore();
+    // Dezember-Strahl (16°)
+    const dA = 16 * Math.PI / 180, L2 = 760;
+    const pd = eo(seg(t, 14.6, 16.0));
+    const dx = ox + L2 * Math.cos(dA) * pd, dy = hy - 40 - L2 * Math.sin(dA) * pd;
+    g.save(); g.globalAlpha = cc; g.strokeStyle = GOLD; g.lineWidth = 5;
+    g.beginPath(); g.moveTo(ox, hy - 40); g.lineTo(dx, dy); g.stroke();
+    g.lineWidth = 4; g.beginPath(); g.arc(ox, hy - 40, 150, -dA * pd, 0); g.stroke();
+    g.restore();
+    sunGlow(dx, dy, 48, cc * sm(seg(t, 14.6, 15.0)));
+    g.save(); g.globalAlpha = cc * sm(seg(t, 15.6, 16.2)); g.font = '800 44px "Inter Display"'; g.fillStyle = GOLD;
+    g.fillText('Dezember: 16°', ox + 40, hy + 84); g.restore();
+    txt('Das Licht fällt flach ein, und die Sonne ist nur kurz am Himmel.', {y: 1420, size: 46, family: 'Inter', weight: 600, alpha: cc * sm(seg(t, 16.2, 16.8)), lh: 1.3});
+    txt('Werte für die Mitte Deutschlands', {y: 1560, size: 30, family: 'Inter', weight: 500, color: DIM, alpha: cc * sm(seg(t, 16.4, 17.0))});
+  }
+  // D: Ausblick
+  const d = inout(t, 18.8, 22.4);
+  if (d > 0) {
+    const rise = eo(seg(t, 18.9, 21.4));
+    sunGlow(540, lerp(1500, 1160, rise), 130, d);
+    g.save(); g.globalAlpha = d; g.fillStyle = 'rgba(8,12,30,0.95)'; g.fillRect(0, 1300, W, 620);
+    g.strokeStyle = 'rgba(245,247,255,0.5)'; g.lineWidth = 3; g.beginPath(); g.moveTo(80, 1300); g.lineTo(1000, 1300); g.stroke(); g.restore();
+    txt('Die gute Nachricht: Ab morgen werden die Tage wieder länger.', {y: 470, size: 92, alpha: d, hl: ['länger.']});
+  }
+  endCard(t, 22.2, 'für jeden Tag ein Staunen über das Weltall.', 'US Naval Observatory (Zeitpunkt); sterngucker.de (Sonnenstand)');
+}
+
+/* ---------- Video 2: Wie alt ist das Licht? ---------- */
+const ROWS = [['Mond → Erde', '1,3 Sekunden'], ['Sonne → Erde', '8 Min. 20 Sek.'], ['Sonne → Jupiter', '43 Minuten'], ['Sonne → Neptun', 'rund 4 Stunden'], ['Nächster Stern → uns', '4,25 Jahre']];
+function photon(x, y, a, trail = 160) {
+  g.save(); g.globalAlpha = clamp(a);
+  const gr = g.createLinearGradient(x - trail, y, x, y);
+  gr.addColorStop(0, 'rgba(255,240,200,0)'); gr.addColorStop(1, 'rgba(255,240,200,0.9)');
+  g.strokeStyle = gr; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - trail, y); g.lineTo(x, y); g.stroke();
+  neb(x, y, 46, 'rgba(255,226,150,0.6)');
+  g.fillStyle = '#FFF8E1'; g.beginPath(); g.arc(x, y, 9, 0, TAU); g.fill();
+  g.restore();
+}
+function light(t) {
+  background(t);
+  brand(sm(seg(t, 0.1, 0.7)) * (1 - sm(seg(t, 24.0, 24.5))));
+  const a = inout(t, 0.2, 4.5);
+  if (a > 0) {
+    const off = (1 - eo(seg(t, 0.2, 0.9))) * 40;
+    pill('LICHTGESCHWINDIGKEIT', 96, 540 + off, a);
+    txt('Du siehst die Sonne so, wie sie vor 8 Minuten war.', {y: 620 + off, size: 116, alpha: a, hl: ['8', 'Minuten']});
+  }
+  const b = inout(t, 4.3, 8.3);
+  if (b > 0) {
+    txt('Licht schafft rund 300.000 Kilometer pro Sekunde.', {y: 560, size: 96, alpha: b, hl: ['300.000']});
+    for (let k = 0; k < 3; k++) {
+      const pk = ((t - 4.6) * 1.15 + k * 0.33) % 1;
+      if (t > 4.6) photon(lerp(-100, W + 200, pk), 1240 + k * 90, b * 0.9, 260);
+    }
+  }
+  const cc = inout(t, 8.1, 21.0);
+  if (cc > 0) {
+    txt('So lange ist Licht unterwegs:', {y: 360, size: 76, alpha: cc * sm(seg(t, 8.2, 8.8))});
+    ROWS.forEach(([lab, val], i) => {
+      const t0 = 8.8 + i * 2.3, y0 = 560 + i * 170;
+      const ra = cc * sm(seg(t, t0, t0 + 0.4));
+      if (ra <= 0) return;
+      txt(lab, {y: y0, size: 40, family: 'Inter', weight: 600, color: DIM, alpha: ra});
+      g.save(); g.globalAlpha = ra * 0.5; g.strokeStyle = 'rgba(245,247,255,0.35)'; g.lineWidth = 3;
+      g.beginPath(); g.moveTo(96, y0 + 96); g.lineTo(910, y0 + 96); g.stroke(); g.restore();
+      const pp = eo(seg(t, t0 + 0.3, t0 + 1.6));
+      if (pp < 1) { const px = lerp(96, 910, pp); photon(px, y0 + 96, ra, Math.min(140, px - 96)); }
+      else { g.save(); g.globalAlpha = ra; g.fillStyle = GOLD; g.beginPath(); g.arc(910, y0 + 96, 9, 0, TAU); g.fill(); g.restore(); }
+      txt(val, {y: y0 - 4, size: 50, x: 910, align: 'right', color: GOLD, alpha: ra * sm(seg(t, t0 + 1.5, t0 + 1.9))});
+    });
+  }
+  const d = inout(t, 20.9, 24.4);
+  if (d > 0) txt('Je weiter du ins All schaust, desto tiefer blickst du in die Vergangenheit.', {y: 560, size: 86, alpha: d, hl: ['Vergangenheit.']});
+  endCard(t, 24.2, 'für jeden Tag ein Staunen über das Weltall.', 'NASA (Mond, Jupiter, Proxima Centauri); Smithsonian (Sonne); AMNH (Neptun)');
+}
+
+/* ---------- Video 3: Zoom durchs Universum ---------- */
+const LY = 9.4607e12, AU = 1.496e8;
+const GAL = {x: -26000 * LY, y: 0};
+const AND = {x: GAL.x + 2.5e6 * LY * Math.cos(-0.85), y: GAL.y + 2.5e6 * LY * Math.sin(-0.85)};
+const EARTHP = {x: AU, y: 0};
+const ORBITS = [5.79e7, 1.082e8, 1.496e8, 2.279e8, 7.785e8, 1.432e9, 2.867e9, 4.515e9];
+const R1 = rnd(11);
+const MW = Array.from({length: 4200}, () => {
+  const arm = Math.floor(R1() * 4), r = 0.06 + 0.94 * Math.sqrt(R1());
+  const th = arm * Math.PI / 2 + Math.log(r) * 3.0 + (R1() - 0.5) * 0.55 / Math.max(r, 0.25);
+  const rr = r * 50000 * LY;
+  return {x: GAL.x + rr * Math.cos(th), y: GAL.y + rr * Math.sin(th), w: r};
+});
+const ANDP = Array.from({length: 1800}, () => {
+  const r = Math.sqrt(R1()) * 110000 * LY, th = R1() * TAU;
+  const x = r * Math.cos(th), y = r * Math.sin(th) * 0.38;
+  return {x: AND.x + x * Math.cos(0.6) - y * Math.sin(0.6), y: AND.y + x * Math.sin(0.6) + y * Math.cos(0.6), w: r / (110000 * LY)};
+});
+const UNI_R = 46.5e9 * LY;
+const WEB = Array.from({length: 5200}, () => {
+  // Filament-artige Verteilung: Punkte entlang zufälliger Linien
+  const cx = (R1() * 2 - 1), cy = (R1() * 2 - 1); const ang = R1() * TAU, len = 0.05 + R1() * 0.2, f = R1();
+  let x = cx + Math.cos(ang) * len * f, y = cy + Math.sin(ang) * len * f;
+  const d = Math.hypot(x, y); if (d > 0.98) { x *= 0.98 / d; y *= 0.98 / d; }
+  return {x: x * UNI_R, y: y * UNI_R, b: R1()};
+});
+const LOCAL = Array.from({length: 1700}, () => { const r = Math.sqrt(R1()) * 3000 * LY, th = R1() * TAU; return {x: r * Math.cos(th), y: r * Math.sin(th), b: R1()}; });
+const NEAR = Array.from({length: 140}, () => { const r = (0.3 + R1() * 19.7) * LY, th = R1() * TAU; return {x: r * Math.cos(th), y: r * Math.sin(th), b: R1()}; });
+// Kamera: log10(Bildbreite in km) über die Zeit
+const KEYS = [[3.4, 4.2], [5.6, 4.2], [7.0, 5.98], [9.2, 5.98], [10.8, 10.03], [13.0, 10.03], [14.6, 13.98], [16.8, 13.98], [18.6, 18.03], [20.8, 18.03], [22.4, 19.5], [24.4, 19.5], [25.9, 24.0], [30, 24.0]];
+function logView(t) {
+  if (t <= KEYS[0][0]) return KEYS[0][1];
+  for (let i = 0; i < KEYS.length - 1; i++) {
+    const [t0, v0] = KEYS[i], [t1, v1] = KEYS[i + 1];
+    if (t <= t1) return lerp(v0, v1, sm((t - t0) / (t1 - t0)));
+  }
+  return KEYS[KEYS.length - 1][1];
+}
+function camAt(lv) {
+  const mid = {x: (GAL.x + AND.x) / 2, y: (GAL.y + AND.y) / 2};
+  let p = {...EARTHP};
+  const k1 = sm((lv - 6.6) / 2.6); p = {x: lerp(EARTHP.x, 0, k1), y: 0};
+  const k2 = sm((lv - 17.0) / 1.0); p = {x: lerp(p.x, GAL.x, k2), y: lerp(p.y, GAL.y, k2)};
+  const k3 = sm((lv - 18.4) / 1.2); p = {x: lerp(p.x, mid.x, k3), y: lerp(p.y, mid.y, k3)};
+  const k4 = sm((lv - 20.5) / 2.5); p = {x: lerp(p.x, 0, k4), y: lerp(p.y, 0, k4)};
+  return p;
+}
+const vis = (px, lo, hi) => sm((px - lo) / lo) * (1 - sm((px - hi) / hi));
+const LEVELS = [
+  [3.6, 5.6, 'Die Erde', '12.742 km Durchmesser'],
+  [7.1, 9.2, 'Erde und Mond', '384.400 km Abstand. Licht braucht dafür 1,3 Sekunden.'],
+  [10.9, 13.0, 'Unser Sonnensystem', 'Bis zum Neptun sind es rund 4,5 Milliarden Kilometer.'],
+  [14.7, 16.8, 'Der nächste Stern', 'Proxima Centauri ist 4,25 Lichtjahre entfernt.'],
+  [18.7, 20.8, 'Unsere Milchstraße', 'Rund 100.000 Lichtjahre breit, mit 100 bis 400 Milliarden Sternen.'],
+  [22.5, 24.4, 'Die Andromeda-Galaxie', 'Unsere große Nachbarin, 2,5 Millionen Lichtjahre entfernt.'],
+  [26.0, 27.4, 'Das beobachtbare Universum', 'Über 90 Milliarden Lichtjahre Durchmesser. Und wir sind mittendrin.']
+];
+function zoom(t) {
+  background(t, 0.85);
+  brand(sm(seg(t, 0.1, 0.7)) * (1 - sm(seg(t, 27.2, 27.7))));
+  const a = inout(t, 0.2, 3.7);
+  if (a > 0) {
+    const off = (1 - eo(seg(t, 0.2, 0.9))) * 40;
+    pill('MASSSTAB', 96, 540 + off, a);
+    txt('Wie groß ist das Universum? Halt dich fest.', {y: 620 + off, size: 120, alpha: a, hl: ['Universum?']});
+  }
+  if (t > 3.2 && t < 28.2) {
+    const za = sm(seg(t, 3.2, 3.9)) * (1 - sm(seg(t, 27.4, 28.0)));
+    const lv = logView(t), s = 900 / Math.pow(10, lv), cam = camAt(lv);
+    const CX = 540, CY = 1080;
+    const X = p => CX + (p.x - cam.x) * s, Y = p => CY + (p.y - cam.y) * s;
+    g.save(); g.globalAlpha = za;
+    // Beobachtbares Universum
+    let pr = UNI_R * s, va = vis(pr, 120, 1e9);
+    if (va > 0) {
+      g.globalAlpha = za * va;
+      neb(X({x: 0}), Y({y: 0}), pr * 1.05, 'rgba(142,123,255,0.18)');
+      for (const p of WEB) { const x = X(p), y = Y(p); if (x < -5 || x > W + 5 || y < -5 || y > H + 5) continue; g.fillStyle = p.b > 0.7 ? '#FFE2A8' : p.b > 0.35 ? '#B9C8FF' : '#8E7BFF'; g.fillRect(x, y, 2.2, 2.2); }
+      g.strokeStyle = 'rgba(185,200,255,0.5)'; g.lineWidth = 3; g.beginPath(); g.arc(X({x: 0}), Y({y: 0}), pr, 0, TAU); g.stroke();
+    }
+    if (lv > 18.9 && lv < 21) { const la = za * sm((lv - 18.9) / 0.3) * (1 - sm((lv - 20.3) / 0.6)); g.globalAlpha = la; g.font = '700 30px "Inter"'; g.fillStyle = WHITE; g.fillText('Milchstraße', X(GAL) + 30, Y(GAL) + 50); g.fillText('Andromeda', X(AND) - 80, Y(AND) - 64); }
+    if (lv > 23.2) { const ua = za * sm((lv - 23.2) / 0.6); g.globalAlpha = ua; g.fillStyle = GOLD; g.beginPath(); g.arc(X({x: 0}), Y({y: 0}), 7, 0, TAU); g.fill(); g.font = '700 30px "Inter"'; g.fillText('Hier sind wir', X({x: 0}) + 16, Y({y: 0}) + 10); }
+    // Andromeda
+    pr = 110000 * LY * s; va = vis(pr, 4, 6000) * (1 - sm(seg(lv, 22.2, 23.4)));
+    if (va > 0) {
+      g.globalAlpha = za * va; neb(X(AND), Y(AND), Math.max(pr * 0.8, 18), 'rgba(255,214,160,0.55)');
+      for (const p of ANDP) { const x = X(p), y = Y(p); g.fillStyle = p.w < 0.3 ? '#FFE2A8' : '#CFD8FF'; g.fillRect(x, y, 1.8, 1.8); }
+    }
+    // Milchstraße
+    pr = 50000 * LY * s; va = vis(pr, 4, 9000) * (1 - sm(seg(lv, 22.4, 23.4)));
+    if (va > 0) {
+      g.globalAlpha = za * va; neb(X(GAL), Y(GAL), Math.max(pr * 0.5, 14), 'rgba(255,214,150,0.6)');
+      for (const p of MW) { const x = X(p), y = Y(p); if (x < -5 || x > W + 5 || y < -5 || y > H + 5) continue; g.fillStyle = p.w < 0.25 ? '#FFE2A8' : p.w < 0.6 ? '#E6ECFF' : '#9FC2FF'; g.fillRect(x, y, 2, 2); }
+      if (pr > 150 && lv < 19) {
+        const mx = X({x: 0}), my = Y({y: 0});
+        g.globalAlpha = za * va * sm(seg(t, 18.6, 19.1)); g.strokeStyle = GOLD; g.lineWidth = 4; g.beginPath(); g.arc(mx, my, 16, 0, TAU); g.stroke();
+        g.font = '700 32px "Inter"'; g.fillStyle = GOLD; g.fillText('Du bist hier', mx + 26, my + 10);
+      }
+    }
+    // Sterne der Umgebung (füllt den Übergang zur Milchstraße)
+    pr = 3000 * LY * s; va = vis(pr, 60, 7000) * (1 - sm(seg(lv, 17.6, 18.3)));
+    if (va > 0) { g.globalAlpha = za * va; for (const p of LOCAL) { const x = X(p), y = Y(p); if (x < -5 || x > W + 5 || y < -5 || y > H + 5) continue; g.fillStyle = p.b > 0.7 ? '#FFE9C2' : '#DCE6FF'; g.fillRect(x, y, 1.5 + p.b, 1.5 + p.b); } }
+    // Nachbarsterne + Proxima
+    pr = 4.25 * LY * s; va = vis(pr, 6, 4000);
+    if (va > 0) {
+      g.globalAlpha = za * va;
+      for (const p of NEAR) { g.fillStyle = p.b > 0.6 ? '#FFE9C2' : '#DCE6FF'; g.beginPath(); g.arc(X(p), Y(p), 1.6 + p.b * 1.8, 0, TAU); g.fill(); }
+      g.setLineDash([10, 12]); g.strokeStyle = 'rgba(255,138,101,0.55)'; g.lineWidth = 3; g.beginPath(); g.arc(X({x: 0}), Y({y: 0}), pr, 0, TAU); g.stroke(); g.setLineDash([]);
+      const px = X({x: 4.25 * LY * Math.cos(-0.75)}), py = Y({y: 4.25 * LY * Math.sin(-0.75)});
+      neb(px, py, 24, 'rgba(255,138,101,0.8)'); g.fillStyle = RED; g.beginPath(); g.arc(px, py, 7, 0, TAU); g.fill();
+      g.font = '700 30px "Inter"'; g.fillText('Proxima Centauri', px - 120, py - 26);
+    }
+    // Planetenbahnen
+    ORBITS.forEach((r, i) => {
+      const prr = r * s, v = vis(prr, 3, 5000);
+      if (v <= 0) return;
+      g.globalAlpha = za * v * (i === 7 ? 0.9 : 0.5); g.strokeStyle = i === 7 ? TEAL : 'rgba(245,247,255,0.5)'; g.lineWidth = i === 7 ? 3 : 2;
+      g.beginPath(); g.arc(X({x: 0}), Y({y: 0}), prr, 0, TAU); g.stroke();
+      const ang = 0.9 + i * 1.3; g.fillStyle = i === 2 ? BLUE : '#E8E1D2'; g.beginPath(); g.arc(X({x: r * Math.cos(ang)}), Y({y: r * Math.sin(ang)}), 4, 0, TAU); g.fill();
+    });
+    // Sonne
+    pr = 696000 * s; va = vis(Math.max(pr, 3), 2, 1e7) * (1 - sm(seg(lv, 15.0, 16.2)));
+    if (va > 0) { g.globalAlpha = 1; sunGlow(X({x: 0}), Y({y: 0}), Math.max(pr, 7), za * va); }
+    // Mond + Erde
+    pr = 384400 * s; va = vis(pr, 3, 4000);
+    if (va > 0) {
+      g.globalAlpha = za * va; g.strokeStyle = 'rgba(245,247,255,0.45)'; g.lineWidth = 2; g.beginPath(); g.arc(X(EARTHP), Y(EARTHP), pr, 0, TAU); g.stroke();
+      const mp = {x: EARTHP.x + 384400 * Math.cos(-0.6), y: 384400 * Math.sin(-0.6)};
+      g.fillStyle = '#D9D9DE'; g.beginPath(); g.arc(X(mp), Y(mp), Math.max(1737 * s, 5), 0, TAU); g.fill();
+      if (pr > 120 && pr < 1400) { g.globalAlpha = za * va * vis(pr, 150, 700); g.font = '700 30px "Inter"'; g.fillStyle = WHITE; g.fillText('Mond', X(mp) + 14, Y(mp) - 12); g.fillStyle = BLUE; g.fillText('Erde', X(EARTHP) + 16, Y(EARTHP) + 40); }
+    }
+    pr = 6371 * s; va = vis(Math.max(pr, 2), 1.5, 1e6) * (1 - sm(seg(lv, 9.6, 10.4)));
+    if (va > 0) { g.globalAlpha = 1; earth(X(EARTHP), Y(EARTHP), Math.max(pr, 4), Math.PI, za * va); }
+    g.restore();
+    // Beschriftungen
+    for (const [t0, t1, title, sub] of LEVELS) {
+      const la = inout(t, t0, t1, 0.4, 0.35);
+      if (la <= 0) continue;
+      let y = txt(title, {y: 380, size: 84, alpha: la});
+      txt(sub, {y: y + 12, size: 44, family: 'Inter', weight: 600, color: DIM, alpha: la, lh: 1.3});
+    }
+  }
+  endCard(t, 27.8, 'für jeden Tag ein Staunen über das Weltall.', 'NASA (Erde, Mond, Milchstraße, Proxima Centauri, beobachtbares Universum); Goethe-Institut/NASA (Andromeda)');
+}
+
+const VIDEOS = {solstice: [solstice, 25], light: [light, 27], zoom: [zoom, 30.5]};
+window.DUR = VIDEOS[VID][1];
+window.renderFrame = t => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; VIDEOS[VID][0](t); return c.toDataURL('image/jpeg', 0.92); };
+</script>
+</body>
+</html>
