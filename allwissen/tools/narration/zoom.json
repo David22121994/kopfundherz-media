@@ -1,0 +1,113 @@
+[
+ {
+  "a": [
+   0.0,
+   3.4
+  ],
+  "text": "Wie groß ist das Universum? Halt dich fest."
+ },
+ {
+  "a": [
+   3.4,
+   5.15
+  ],
+  "text": "Die Erde: knapp dreizehntausend Kilometer."
+ },
+ {
+  "a": [
+   5.15,
+   7.1
+  ]
+ },
+ {
+  "a": [
+   7.1,
+   8.75
+  ],
+  "text": "Bis zum Mond: dreihundertvierundachtzigtausend Kilometer.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   8.75,
+   10.9
+  ]
+ },
+ {
+  "a": [
+   10.9,
+   12.55
+  ],
+  "text": "Bis zum Neptun: rund viereinhalb Milliarden Kilometer.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   12.55,
+   14.7
+  ]
+ },
+ {
+  "a": [
+   14.7,
+   16.35
+  ],
+  "text": "Der nächste Stern: vier Komma zwei fünf Lichtjahre entfernt.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   16.35,
+   18.7
+  ]
+ },
+ {
+  "a": [
+   18.7,
+   20.35
+  ],
+  "text": "Die Milchstraße: hunderttausend Lichtjahre breit, mit bis zu vierhundert Milliarden Sternen.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   20.35,
+   22.5
+  ]
+ },
+ {
+  "a": [
+   22.5,
+   23.95
+  ],
+  "text": "Die Andromeda-Galaxie: zweieinhalb Millionen Lichtjahre entfernt.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   23.95,
+   26.0
+  ]
+ },
+ {
+  "a": [
+   26.0,
+   26.95
+  ],
+  "text": "Das beobachtbare Universum: über neunzig Milliarden Lichtjahre. Und wir mittendrin.",
+  "pre": 1.0
+ },
+ {
+  "a": [
+   26.95,
+   27.8
+  ]
+ },
+ {
+  "a": [
+   27.8,
+   30.5
+  ],
+  "text": "Folg All Wissen für jeden Tag ein Staunen über das Weltall."
+ }
+]
