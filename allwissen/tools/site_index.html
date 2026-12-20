@@ -102,6 +102,7 @@ button:focus-visible,a:focus-visible,.track:focus-visible,video:focus-visible{ou
 .chip.v{background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--goldink)}
 .st{font-size:13px;font-weight:700;margin-left:auto}
 .st.ok{color:var(--blue)}
+.tt{font-size:13px;font-weight:600;color:var(--blue)}
 .st.wait{color:var(--navy);background:var(--gold);border-radius:999px;padding:3px 10px}
 .post h3{font-size:clamp(21px,4vw,26px);margin:8px 0 14px}
 .vid{width:min(78vw,320px);aspect-ratio:9/16;border-radius:14px;display:block;background:#05071a}
@@ -158,10 +159,10 @@ details.src ul{margin:6px 0 0;padding-left:20px}
     $("bname").textContent = w.brand;
     $("title").textContent = `Deine erste Woche: ${w.posts.length} Beiträge`;
     $("meta").textContent = `${w.week_label} · ${nv} animierte Videos, ${w.posts.length - nv} Karussells`;
-    const open = w.posts.filter(p => p.status !== "geplant").length;
-    $("status").textContent = open === 0 ? "Alle Beiträge sind geplant"
+    const open = w.posts.filter(p => p.status === "wartet").length;
+    $("status").textContent = open === 0 ? "Alle Beiträge sind geplant oder online"
       : open === w.posts.length ? "Wartet auf deine Freigabe"
-      : `${w.posts.length - open} geplant · ${open} ${open === 1 ? "wartet" : "warten"} auf deine Freigabe`;
+      : `${w.posts.length - open} online oder geplant · ${open} ${open === 1 ? "wartet" : "warten"} auf deine Freigabe`;
     $("pname").textContent = w.profile.display_name;
     $("pbio").textContent = w.profile.bio;
 
@@ -173,7 +174,7 @@ details.src ul{margin:6px 0 0;padding-left:20px}
       <article class="post" id="p-${esc(p.id)}">
         <div class="phead"><span class="when">${esc(p.weekday)} ${day(p.date)} · ${esc(p.time)} Uhr</span>
           <span class="chip ${p.type === "video" ? "v" : ""}">${p.type === "video" ? "Video" : "Karussell"}</span>
-          <span class="st ${p.status === "geplant" ? "ok" : "wait"}">${p.status === "geplant" ? "Geplant ✓" : "Wartet auf Freigabe"}</span></div>
+          <span class="st ${p.status === "wartet" ? "wait" : "ok"}">${p.status === "online" ? "Online ✓" : p.status === "geplant" ? "Geplant ✓" : "Wartet auf Freigabe"}</span>${p.tiktok_url ? ` <a class="tt" href="${esc(p.tiktok_url)}" target="_blank" rel="noopener">Auf TikTok ansehen</a>` : ""}</div>
         <h3>${esc(p.topic)}</h3>
         ${media(p)}
         <p class="cap">${esc(p.caption)}</p>

@@ -9,18 +9,30 @@
   },
   "posts": [
     {
-      "id": "2026-12-21-sonnenwende",
+      "id": "2026-12-20-sonnenwende",
       "type": "video",
       "video_id": "solstice",
       "duration": 25,
-      "date": "2026-12-21",
-      "weekday": "Mo",
-      "time": "18:00",
-      "topic": "Wintersonnenwende: der kürzeste Tag",
-      "status": "wartet",
-      "caption": "Heute ist der kürzeste Tag des Jahres ☀️ Um 21:50 Uhr ist Wintersonnenwende. Schuld an den kurzen Tagen ist die schiefe Erdachse: Sie ist um 23,4° geneigt, und im Dezember zeigt die Nordhalbkugel von der Sonne weg. Mittags steht die Sonne in der Mitte Deutschlands gerade mal 16° hoch, im Juni sind es 63°. Die gute Nachricht: Ab morgen werden die Tage wieder länger 🌅\n\nQuellen: US Naval Observatory (Zeitpunkt), sterngucker.de (Sonnenstand)",
-      "hashtags": ["#wintersonnenwende", "#weltall", "#astronomie", "#wissen", "#allwissen"],
-      "sources": ["US Naval Observatory: Zeitpunkt der Sonnenwende 21.12.2026, 20:50 UT = 21:50 MEZ", "sterngucker.de: Mittagshöhe der Sonne (Mitte Deutschlands) Dezember ca. 16°, Juni ca. 63°"]
+      "date": "2026-12-20",
+      "weekday": "So",
+      "time": "20:48",
+      "topic": "Wintersonnenwende: morgen ist der kürzeste Tag",
+      "status": "online",
+      "caption": "Morgen ist der kürzeste Tag des Jahres ☀️ Am Montag um 21:50 Uhr ist Wintersonnenwende. Schuld an den kurzen Tagen ist die schiefe Erdachse: Sie ist um 23,4° geneigt, und im Dezember zeigt die Nordhalbkugel von der Sonne weg. Mittags steht die Sonne in der Mitte Deutschlands gerade mal 16° hoch, im Juni sind es 63°. Die gute Nachricht: Ab Dienstag werden die Tage wieder länger 🌅\n\nQuellen: US Naval Observatory (Zeitpunkt), sterngucker.de (Sonnenstand)",
+      "hashtags": [
+        "#wintersonnenwende",
+        "#weltall",
+        "#astronomie",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "US Naval Observatory: Zeitpunkt der Sonnenwende 21.12.2026, 20:50 UT = 21:50 MEZ",
+        "sterngucker.de: Mittagshöhe der Sonne (Mitte Deutschlands) Dezember ca. 16°, Juni ca. 63°"
+      ],
+      "tiktok_title": "Morgen ist der kürzeste Tag des Jahres ☀️",
+      "tiktok_url": "https://www.tiktok.com/@AllWissen/video/7721475512589110550",
+      "metricool_id": 477415179
     },
     {
       "id": "2026-12-22-winzige-erde",
@@ -32,30 +44,128 @@
       "tiktok_title": "So winzig ist die Erde wirklich 🌍",
       "status": "wartet",
       "caption": "Du hältst die Erde für groß? 🌍 Jupiter ist rund 11-mal so breit. Die Sonne ist fast 10-mal so breit wie Jupiter, und 1,3 Millionen Erden würden in sie hineinpassen. Und dann kommt Beteigeuze: rund 700-mal so groß wie die Sonne. Das Beste: Du kannst sie im Winter abends selbst sehen, als rötliche Schulter des Orion 🔭 Welcher Vergleich hat dich am meisten umgehauen?\n\nQuellen: NASA, Stanford Solar Center",
-      "hashtags": ["#weltall", "#beteigeuze", "#astronomie", "#wissen", "#allwissen"],
-      "sources": ["NASA Planetary Fact Sheet: Durchmesser Erde 12.756 km, Jupiter 142.984 km", "NASA Sun Fact Sheet: Sonnenradius 695.700 km (109-mal Erde)", "Stanford Solar Center / NASA: rund 1,3 Millionen Erden passen in die Sonne", "NASA: Beteigeuze rund 700-mal so groß wie die Sonne, würde an ihrer Stelle über die Marsbahn hinausreichen"],
+      "hashtags": [
+        "#weltall",
+        "#beteigeuze",
+        "#astronomie",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Planetary Fact Sheet: Durchmesser Erde 12.756 km, Jupiter 142.984 km",
+        "NASA Sun Fact Sheet: Sonnenradius 695.700 km (109-mal Erde)",
+        "Stanford Solar Center / NASA: rund 1,3 Millionen Erden passen in die Sonne",
+        "NASA: Beteigeuze rund 700-mal so groß wie die Sonne, würde an ihrer Stelle über die Marsbahn hinausreichen"
+      ],
       "slides": [
-        {"type": "cover", "kicker": "Größenvergleich", "title": "So <em>winzig</em> ist die Erde wirklich", "sub": "In vier Schritten vom Heimatplaneten zum Riesenstern.", "deco": "redgiant"},
-        {"type": "compare", "label": "Schritt 1", "title": "Jupiter ist rund <em>11-mal</em> so breit wie die Erde.",
-         "vis": {"kind": "circles", "h": 600, "max": 470, "items": [
-           {"name": "Erde", "sub": "12.756 km", "d": 12756, "body": "earth"},
-           {"name": "Jupiter", "sub": "142.984 km", "d": 142984, "body": "jupiter"}]},
-         "note": "Beide Kugeln im selben Maßstab."},
-        {"type": "compare", "label": "Schritt 2", "title": "Die Sonne ist fast <em>10-mal</em> so breit wie Jupiter.",
-         "vis": {"kind": "circles", "h": 640, "max": 520, "gap": 70, "items": [
-           {"name": "Jupiter", "sub": "142.984 km", "d": 142984, "body": "jupiter"},
-           {"name": "Sonne", "sub": "1,39 Mio. km", "d": 1391400, "body": "sun"}]}},
-        {"type": "stat", "label": "Die Sonne in Zahlen", "items": [
-          {"value": "<em>109</em>×", "caption": "so breit wie die Erde ist die Sonne."},
-          {"value": "<em>1,3</em> Mio.", "caption": "Erden würden in die Sonne hineinpassen.", "style": "blue"}]},
-        {"type": "compare", "label": "Schritt 3", "title": "Und dann kommt <em>Beteigeuze</em>.", "body": "Dieser Riesenstern ist rund 700-mal so groß wie unsere Sonne.",
-         "vis": {"kind": "arc", "h": 560, "ratio": 700, "small_px": 6, "top": 300, "small": "Sonne", "big": "Beteigeuze"},
-         "note": "Sonne und Beteigeuze im selben Maßstab."},
-        {"type": "orbits", "label": "Schritt 4", "title": "An der Stelle der Sonne würde sie über die <em>Marsbahn</em> hinausreichen.",
-         "vis": {"kind": "orbits", "h": 640, "star_px": 300},
-         "note": "Merkur, Venus, Erde und Mars kreisten dann in ihrem Inneren."},
-        {"type": "tip", "label": "So findest du sie", "body": "Such im Winter abends das Sternbild Orion mit seinen drei Gürtelsternen. Der helle, rötliche Stern oben links davon ist Beteigeuze."},
-        {"type": "end", "source": "NASA (Planeten, Sonne, Beteigeuze); Stanford Solar Center"}
+        {
+          "type": "cover",
+          "kicker": "Größenvergleich",
+          "title": "So <em>winzig</em> ist die Erde wirklich",
+          "sub": "In vier Schritten vom Heimatplaneten zum Riesenstern.",
+          "deco": "redgiant"
+        },
+        {
+          "type": "compare",
+          "label": "Schritt 1",
+          "title": "Jupiter ist rund <em>11-mal</em> so breit wie die Erde.",
+          "vis": {
+            "kind": "circles",
+            "h": 600,
+            "max": 470,
+            "items": [
+              {
+                "name": "Erde",
+                "sub": "12.756 km",
+                "d": 12756,
+                "body": "earth"
+              },
+              {
+                "name": "Jupiter",
+                "sub": "142.984 km",
+                "d": 142984,
+                "body": "jupiter"
+              }
+            ]
+          },
+          "note": "Beide Kugeln im selben Maßstab."
+        },
+        {
+          "type": "compare",
+          "label": "Schritt 2",
+          "title": "Die Sonne ist fast <em>10-mal</em> so breit wie Jupiter.",
+          "vis": {
+            "kind": "circles",
+            "h": 640,
+            "max": 520,
+            "gap": 70,
+            "items": [
+              {
+                "name": "Jupiter",
+                "sub": "142.984 km",
+                "d": 142984,
+                "body": "jupiter"
+              },
+              {
+                "name": "Sonne",
+                "sub": "1,39 Mio. km",
+                "d": 1391400,
+                "body": "sun"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "label": "Die Sonne in Zahlen",
+          "items": [
+            {
+              "value": "<em>109</em>×",
+              "caption": "so breit wie die Erde ist die Sonne."
+            },
+            {
+              "value": "<em>1,3</em> Mio.",
+              "caption": "Erden würden in die Sonne hineinpassen.",
+              "style": "blue"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "label": "Schritt 3",
+          "title": "Und dann kommt <em>Beteigeuze</em>.",
+          "body": "Dieser Riesenstern ist rund 700-mal so groß wie unsere Sonne.",
+          "vis": {
+            "kind": "arc",
+            "h": 560,
+            "ratio": 700,
+            "small_px": 6,
+            "top": 300,
+            "small": "Sonne",
+            "big": "Beteigeuze"
+          },
+          "note": "Sonne und Beteigeuze im selben Maßstab."
+        },
+        {
+          "type": "orbits",
+          "label": "Schritt 4",
+          "title": "An der Stelle der Sonne würde sie über die <em>Marsbahn</em> hinausreichen.",
+          "vis": {
+            "kind": "orbits",
+            "h": 640,
+            "star_px": 300
+          },
+          "note": "Merkur, Venus, Erde und Mars kreisten dann in ihrem Inneren."
+        },
+        {
+          "type": "tip",
+          "label": "So findest du sie",
+          "body": "Such im Winter abends das Sternbild Orion mit seinen drei Gürtelsternen. Der helle, rötliche Stern oben links davon ist Beteigeuze."
+        },
+        {
+          "type": "end",
+          "source": "NASA (Planeten, Sonne, Beteigeuze); Stanford Solar Center"
+        }
       ]
     },
     {
@@ -69,8 +179,19 @@
       "topic": "Wie lange Licht durchs All reist",
       "status": "wartet",
       "caption": "Wenn du zur Sonne schaust, siehst du sie so, wie sie vor 8 Minuten und 20 Sekunden war ☀️ Licht ist zwar das Schnellste, was es gibt, aber das Weltall ist riesig: Vom Mond braucht es 1,3 Sekunden, von der Sonne bis zum Neptun rund 4 Stunden und vom nächsten Stern 4,25 Jahre. Je weiter du hinausschaust, desto tiefer blickst du in die Vergangenheit 🔭\n\nQuellen: NASA, Smithsonian, AMNH",
-      "hashtags": ["#lichtgeschwindigkeit", "#weltall", "#physik", "#wissen", "#allwissen"],
-      "sources": ["NASA: Licht vom Mond zur Erde 1,3 s; Sonne–Jupiter 43 min; Proxima Centauri 4,25 Lichtjahre", "Smithsonian: Licht von der Sonne zur Erde 8 min 20 s", "AMNH: Neptun rund 4 Lichtstunden von der Sonne"]
+      "hashtags": [
+        "#lichtgeschwindigkeit",
+        "#weltall",
+        "#physik",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA: Licht vom Mond zur Erde 1,3 s; Sonne–Jupiter 43 min; Proxima Centauri 4,25 Lichtjahre",
+        "Smithsonian: Licht von der Sonne zur Erde 8 min 20 s",
+        "AMNH: Neptun rund 4 Lichtstunden von der Sonne"
+      ],
+      "tiktok_title": "Du siehst die Sonne, wie sie vor 8 Minuten war ☀️"
     },
     {
       "id": "2026-12-24-fussball-sonne",
@@ -82,28 +203,121 @@
       "tiktok_title": "Wenn die Sonne ein Fußball wäre ⚽",
       "status": "wartet",
       "caption": "Wir schrumpfen das Sonnensystem, bis die Sonne so groß ist wie ein Fußball ⚽ Dann wäre die Erde ein Stecknadelkopf, knapp 24 Meter entfernt. Jupiter wäre eine Kirsche in 123 Metern Abstand, Neptun eine Erbse gut 700 Meter weit weg. Und der nächste Stern? So weit entfernt wie New York von Berlin 🤯 Dazwischen: fast nur leerer Raum.\n\nQuellen: NASA Planetary Fact Sheet, NASA; Maßstab selbst berechnet",
-      "hashtags": ["#sonnensystem", "#weltall", "#astronomie", "#wissen", "#allwissen"],
-      "sources": ["NASA Planetary Fact Sheet: Durchmesser und mittlere Sonnenabstände von Erde, Jupiter, Neptun", "NASA Sun Fact Sheet: Sonnendurchmesser 1.391.400 km", "NASA: Proxima Centauri 4,25 Lichtjahre; 1 Lichtjahr = 9,46 Billionen km", "Eigene Berechnung: Maßstab 22 cm / 1.391.400 km = 1 : 6,3 Mrd.; Berlin–New York rund 6.385 km Luftlinie"],
+      "hashtags": [
+        "#sonnensystem",
+        "#weltall",
+        "#astronomie",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Planetary Fact Sheet: Durchmesser und mittlere Sonnenabstände von Erde, Jupiter, Neptun",
+        "NASA Sun Fact Sheet: Sonnendurchmesser 1.391.400 km",
+        "NASA: Proxima Centauri 4,25 Lichtjahre; 1 Lichtjahr = 9,46 Billionen km",
+        "Eigene Berechnung: Maßstab 22 cm / 1.391.400 km = 1 : 6,3 Mrd.; Berlin–New York rund 6.385 km Luftlinie"
+      ],
       "slides": [
-        {"type": "cover", "kicker": "Maßstab", "title": "Wenn die Sonne ein <em>Fußball</em> wäre …", "sub": "… wie klein und wie weit weg wäre dann der Rest?", "deco": "football"},
-        {"type": "text", "label": "Maßstab 1 : 6,3 Milliarden", "title": "Wir schrumpfen die Sonne auf <em>22 Zentimeter</em>.", "body": "So groß wie ein Fußball. Alles andere schrumpft im selben Verhältnis mit.",
-         "vis": {"kind": "football", "h": 470, "r": 170}},
-        {"type": "scale", "label": "Die Erde", "items": [
-          {"value": "<em>2</em> mm", "caption": "klein wie ein Stecknadelkopf"},
-          {"value": "<em>23,7</em> m", "caption": "vom Fußball entfernt", "style": "blue"}],
-         "vis": {"kind": "scale", "name": "Erde · 2 mm", "d": 12756, "body": "earth"}},
-        {"type": "scale", "label": "Jupiter", "items": [
-          {"value": "<em>2,3</em> cm", "caption": "so groß wie eine Kirsche"},
-          {"value": "<em>123</em> m", "caption": "entfernt, weiter als ein Fußballfeld", "style": "blue"}],
-         "vis": {"kind": "scale", "name": "Jupiter · 2,3 cm", "d": 142984, "body": "jupiter"}},
-        {"type": "scale", "label": "Neptun", "items": [
-          {"value": "<em>8</em> mm", "caption": "so groß wie eine Erbse"},
-          {"value": "<em>711</em> m", "caption": "vom Fußball entfernt", "style": "blue"}],
-         "vis": {"kind": "scale", "name": "Neptun · 8 mm", "d": 49528, "body": "neptune"}},
-        {"type": "route", "label": "Der nächste Stern", "title": "Proxima Centauri läge rund <em>6.400\u00a0km</em> entfernt.", "body": "Liegt der Fußball in Berlin, wäre der nächste Stern ungefähr in New York.",
-         "vis": {"kind": "route", "dist": "≈ 6.400 km"}},
-        {"type": "text", "label": "Und dazwischen?", "title": "Fast nur <em>leerer Raum</em>.", "body": "Ein Fußball, ein paar Krümel und dazwischen Kilometer um Kilometer Nichts. So leer ist das Weltall."},
-        {"type": "end", "source": "NASA Planetary Fact Sheet (Größen, Abstände); NASA (Lichtjahr); Maßstab selbst berechnet"}
+        {
+          "type": "cover",
+          "kicker": "Maßstab",
+          "title": "Wenn die Sonne ein <em>Fußball</em> wäre …",
+          "sub": "… wie klein und wie weit weg wäre dann der Rest?",
+          "deco": "football"
+        },
+        {
+          "type": "text",
+          "label": "Maßstab 1 : 6,3 Milliarden",
+          "title": "Wir schrumpfen die Sonne auf <em>22 Zentimeter</em>.",
+          "body": "So groß wie ein Fußball. Alles andere schrumpft im selben Verhältnis mit.",
+          "vis": {
+            "kind": "football",
+            "h": 470,
+            "r": 170
+          }
+        },
+        {
+          "type": "scale",
+          "label": "Die Erde",
+          "items": [
+            {
+              "value": "<em>2</em> mm",
+              "caption": "klein wie ein Stecknadelkopf"
+            },
+            {
+              "value": "<em>23,7</em> m",
+              "caption": "vom Fußball entfernt",
+              "style": "blue"
+            }
+          ],
+          "vis": {
+            "kind": "scale",
+            "name": "Erde · 2 mm",
+            "d": 12756,
+            "body": "earth"
+          }
+        },
+        {
+          "type": "scale",
+          "label": "Jupiter",
+          "items": [
+            {
+              "value": "<em>2,3</em> cm",
+              "caption": "so groß wie eine Kirsche"
+            },
+            {
+              "value": "<em>123</em> m",
+              "caption": "entfernt, weiter als ein Fußballfeld",
+              "style": "blue"
+            }
+          ],
+          "vis": {
+            "kind": "scale",
+            "name": "Jupiter · 2,3 cm",
+            "d": 142984,
+            "body": "jupiter"
+          }
+        },
+        {
+          "type": "scale",
+          "label": "Neptun",
+          "items": [
+            {
+              "value": "<em>8</em> mm",
+              "caption": "so groß wie eine Erbse"
+            },
+            {
+              "value": "<em>711</em> m",
+              "caption": "vom Fußball entfernt",
+              "style": "blue"
+            }
+          ],
+          "vis": {
+            "kind": "scale",
+            "name": "Neptun · 8 mm",
+            "d": 49528,
+            "body": "neptune"
+          }
+        },
+        {
+          "type": "route",
+          "label": "Der nächste Stern",
+          "title": "Proxima Centauri läge rund <em>6.400 km</em> entfernt.",
+          "body": "Liegt der Fußball in Berlin, wäre der nächste Stern ungefähr in New York.",
+          "vis": {
+            "kind": "route",
+            "dist": "≈ 6.400 km"
+          }
+        },
+        {
+          "type": "text",
+          "label": "Und dazwischen?",
+          "title": "Fast nur <em>leerer Raum</em>.",
+          "body": "Ein Fußball, ein paar Krümel und dazwischen Kilometer um Kilometer Nichts. So leer ist das Weltall."
+        },
+        {
+          "type": "end",
+          "source": "NASA Planetary Fact Sheet (Größen, Abstände); NASA (Lichtjahr); Maßstab selbst berechnet"
+        }
       ]
     },
     {
@@ -117,8 +331,19 @@
       "topic": "Zoom von der Erde bis ans Ende des beobachtbaren Universums",
       "status": "wartet",
       "caption": "Wie groß ist das Universum? Halt dich fest 🌌 Wir zoomen von der Erde über das Sonnensystem und die Milchstraße bis an den Rand des beobachtbaren Universums: über 90 Milliarden Lichtjahre Durchmesser. Und irgendwo mittendrin: wir 💫 Bis zu welcher Stufe konntest du noch folgen?\n\nQuellen: NASA, Goethe-Institut/NASA",
-      "hashtags": ["#universum", "#weltall", "#milchstraße", "#wissen", "#allwissen"],
-      "sources": ["NASA: Erde 12.742 km, Mond 384.400 km, Proxima Centauri 4,25 Lichtjahre, Milchstraße rund 100.000 Lichtjahre mit 100–400 Mrd. Sternen, beobachtbares Universum rund 93 Mrd. Lichtjahre", "Goethe-Institut/NASA: Andromeda-Galaxie 2,5 Millionen Lichtjahre"]
+      "hashtags": [
+        "#universum",
+        "#weltall",
+        "#milchstraße",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA: Erde 12.742 km, Mond 384.400 km, Proxima Centauri 4,25 Lichtjahre, Milchstraße rund 100.000 Lichtjahre mit 100–400 Mrd. Sternen, beobachtbares Universum rund 93 Mrd. Lichtjahre",
+        "Goethe-Institut/NASA: Andromeda-Galaxie 2,5 Millionen Lichtjahre"
+      ],
+      "tiktok_title": "Wie groß ist das Universum? Halt dich fest 🌌"
     }
-  ]
+  ],
+  "metricool_blog_id": 9099049
 }

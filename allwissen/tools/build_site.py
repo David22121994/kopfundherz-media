@@ -23,6 +23,7 @@ for p in w["posts"]:
     d = site / "posts" / p["id"]
     d.mkdir(parents=True)
     q = {k: p[k] for k in ("id", "type", "date", "weekday", "time", "topic", "status", "caption", "hashtags", "sources")}
+    if p.get("tiktok_url"): q["tiktok_url"] = p["tiktok_url"]
     if p["type"] == "video":
         shutil.copy(out / p["id"] / "video.mp4", d / "video.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.8", "-i", str(d / "video.mp4"), "-frames:v", "1",

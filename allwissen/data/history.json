@@ -1,10 +1,33 @@
 {
   "brand": "AllWissen",
   "topics": [
-    {"date": "2026-12-21", "type": "video", "video_id": "solstice", "topic": "Wintersonnenwende: der kürzeste Tag"},
-    {"date": "2026-12-22", "type": "carousel", "topic": "So winzig ist die Erde wirklich (Erde, Jupiter, Sonne, Beteigeuze)"},
-    {"date": "2026-12-23", "type": "video", "video_id": "light", "topic": "Wie lange Licht durchs All reist"},
-    {"date": "2026-12-24", "type": "carousel", "topic": "Wenn die Sonne ein Fußball wäre (Maßstabsmodell)"},
-    {"date": "2026-12-25", "type": "video", "video_id": "zoom", "topic": "Zoom von der Erde bis ans Ende des beobachtbaren Universums"}
+    {
+      "date": "2026-12-20",
+      "type": "video",
+      "video_id": "solstice",
+      "topic": "Wintersonnenwende: morgen ist der kürzeste Tag (veröffentlicht 20.12. 20:48)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "carousel",
+      "topic": "So winzig ist die Erde wirklich (Erde, Jupiter, Sonne, Beteigeuze)"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "video",
+      "video_id": "light",
+      "topic": "Wie lange Licht durchs All reist"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "carousel",
+      "topic": "Wenn die Sonne ein Fußball wäre (Maßstabsmodell)"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "video",
+      "video_id": "zoom",
+      "topic": "Zoom von der Erde bis ans Ende des beobachtbaren Universums"
+    }
   ]
 }
