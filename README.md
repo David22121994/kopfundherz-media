@@ -20,4 +20,5 @@ automatisch erstellt und über Metricool geplant; die Dateien liegen hier
 - `allwissen/data/history.json` – alle bisherigen Themen
 - `allwissen/tools/video.html` – Animationen (Canvas), `render_video.py` filmt sie und legt Musik darunter
 - `allwissen/tools/render_slides.py` – erzeugt die Karussell-Folien aus der Wochen-JSON
+- `allwissen/tools/build_site.py` + `site_index.html` – stellen die Vorschau-Seite zur Freigabe zusammen
 - `allwissen/brand/profilbild.png` – Profilbild

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AllWissen – Wochenplan</title>
+<meta name="claude:search" content="Wochenvorschau der TikTok-Beiträge des Weltall-Accounts AllWissen: animierte Videos mit Musik und Karussells zu Größenvergleichen im All. Jeder Beitrag zeigt Tag, Uhrzeit, das Video zum Abspielen oder die Folien zum Durchwischen sowie Beschreibung, Hashtags und Quellen zum Kopieren; oben stehen Profilbild, Profiltext und die Einrichtungsschritte. Funktioniert wie ein Redaktionsplan oder Content-Kalender zur Freigabe.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F5FB,#070B1F);--ink:light-dark(#141A33,#EEF1FB);--card:light-dark(#fff,#10163A);--line:light-dark(#DDE2F0,#232B5A);--muted:light-dark(#566080,#A6AEC9);--gold:#FFC55C;--goldink:light-dark(#9A6400,#FFC55C);--blue:light-dark(#2D6FC2,#6FB7FF);--navy:#0B1026;--white:#F5F7FF}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,.track:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(ellipse at 30% 0%,#1b2560 0%,#0b1030 55%,#05071a 100%);color:var(--white);padding:28px 0 30px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.brand svg{width:34px;height:34px}
+.hero h1{font-size:clamp(32px,7vw,50px);letter-spacing:-.02em;margin-top:22px}
+.meta{margin:10px 0 0;color:#C6CCE4;font-size:16px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:rgba(255,197,92,.16);color:#FFD88F;border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.status:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.how{margin:14px 0 0;max-width:62ch;color:#E2E6F5}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:24px;padding-bottom:8px}
+.strip button{flex:0 0 auto;width:132px;scroll-snap-align:start;background:none;border:0;padding:0;color:inherit;text-align:left;position:relative}
+.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.strip .kind{position:absolute;top:8px;left:8px;background:rgba(5,7,26,.78);color:var(--white);font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px}
+.strip span.d{display:block;font-size:13px;margin-top:6px;color:#C6CCE4}
+.strip b{color:var(--white)}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="-40 -40 80 80" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC55C"/><stop offset="1" stop-color="#6FB7FF"/></linearGradient><clipPath id="lc"><circle r="20"/></clipPath></defs><g transform="rotate(-20)" fill="none" stroke-linecap="round"><path d="M-36 0A36 9.2 0 0 1 36 0" stroke="#F5F7FF" stroke-width="3"/><circle r="20" fill="url(#lg)" stroke="none"/><path d="M36 0A36 9.2 0 0 1-36 0" stroke="#0B1030" stroke-opacity=".5" stroke-width="6" clip-path="url(#lc)"/><path d="M36 0A36 9.2 0 0 1-36 0" stroke="#F5F7FF" stroke-width="3"/></g></svg><span id="bname">AllWissen</span></div>
+    <h1 id="title">Deine erste Woche auf TikTok</h1>
+    <p class="meta" id="meta">Wochenplan wird geladen …</p>
+    <div class="status" id="status">Wartet auf Freigabe</div>
+    <p class="how">Geplante Beiträge gehen automatisch über Metricool auf TikTok. Alles mit „Wartet auf Freigabe“ geht erst raus, wenn du mir im Chat „Freigabe“ schreibst. Änderungswünsche kannst du mir einfach schicken.</p>
+    <div class="strip" id="strip" aria-label="Alle Beiträge der Woche"></div>
+  </div>
+</header>
+
+<style>
+.setup,.profile{padding:30px 0 6px}
+.setup h2,.profile h2,.posts>.wrap>h2{font-size:clamp(24px,4.5vw,32px);letter-spacing:-.01em}
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 14px 54px;position:relative}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:14px;display:grid;place-items:center}
+.steps{counter-reset:s}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+.pcard{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+.pcard img{width:96px;height:96px;border-radius:50%;display:block}
+.pname{font-weight:700;font-size:18px}
+.pbio{margin:4px 0 10px}
+.hint{color:var(--muted);font-size:14px;margin:12px 0 0}
+.copy{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:10px 14px;min-height:44px;font-weight:600;font-size:15px}
+.copy.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+<section class="setup">
+  <div class="wrap">
+    <h2>Noch einzurichten</h2>
+    <ol class="steps">
+      <li><b>Metricool Starter buchen</b><span>Damit sind eine zweite Marke und unbegrenzt viele Beiträge möglich, auch für Kopf &amp; Herz.</span></li>
+      <li><b>Neue Marke anlegen und TikTok verbinden</b><span>Verbindungen → „+ Hinzufügen“, dann in der neuen Marke den neuen TikTok-Account verbinden, nicht @kopf.herz0.</span></li>
+      <li><b>Profil in der TikTok-App einrichten</b><span>Name, Bio und Profilbild von unten übernehmen.</span></li>
+      <li><b>Im Chat „Freigabe“ schreiben</b><span>Dann plane ich alle fünf Beiträge in Metricool ein.</span></li>
+    </ol>
+  </div>
+</section>
+<section class="profile">
+  <div class="wrap">
+    <h2>Profil</h2>
+    <div class="pcard">
+      <img id="pimg" alt="Profilbild: gold-blauer Ringplanet vor dunklem Sternenhimmel" src="brand/profilbild.png">
+      <div>
+        <div class="pname" id="pname">AllWissen</div>
+        <p class="pbio" id="pbio"></p>
+        <div class="row">
+          <button class="copy" data-copy="pname">Name kopieren</button>
+          <button class="copy ghost" data-copy="pbio">Bio kopieren</button>
+        </div>
+      </div>
+    </div>
+    <p class="hint">In der TikTok-App: Profil → Profil bearbeiten. Das Profilbild bekommst du von mir auch als Datei im Chat.</p>
+  </div>
+</section>
+
+<style>
+.posts{padding:22px 0 40px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:18px;scroll-margin-top:16px}
+.phead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.when{font-weight:700}
+.chip{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:color-mix(in srgb,var(--blue) 16%,transparent);color:var(--blue)}
+.chip.v{background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--goldink)}
+.st{font-size:13px;font-weight:700;margin-left:auto}
+.st.ok{color:var(--blue)}
+.st.wait{color:var(--navy);background:var(--gold);border-radius:999px;padding:3px 10px}
+.post h3{font-size:clamp(21px,4vw,26px);margin:8px 0 14px}
+.vid{width:min(78vw,320px);aspect-ratio:9/16;border-radius:14px;display:block;background:#05071a}
+.track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:14px;padding-bottom:6px}
+.track img{flex:0 0 auto;width:min(72vw,300px);aspect-ratio:9/16;object-fit:cover;border-radius:14px;scroll-snap-align:start;display:block;background:var(--line)}
+.nav{display:flex;align-items:center;gap:10px;margin-top:10px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1}
+.nav span,.vmeta{color:var(--muted);font-size:14px}
+.vmeta{margin:8px 0 0}
+.cap{white-space:pre-wrap;margin:16px 0 8px;font-size:16px}
+.tags{color:var(--blue);font-weight:600;margin:0 0 12px;overflow-wrap:anywhere}
+details.src{color:var(--muted);font-size:14px;margin:14px 0 0}
+details.src summary{cursor:pointer;font-weight:600;min-height:32px}
+details.src ul{margin:6px 0 0;padding-left:20px}
+.note{color:var(--muted);font-size:14px;margin:26px 0 0;max-width:70ch}
+</style>
+<section class="posts">
+  <div class="wrap">
+    <h2>Die Beiträge</h2>
+    <div id="list"></div>
+    <p class="note">Videos und Bilder hier sind genau die Dateien, die gepostet werden. Die Musik in den Videos ist selbst erzeugt, also frei von Rechten Dritter. Jede Zahl ist mit der angegebenen Quelle abgeglichen.</p>
+  </div>
+</section>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  const day = d => { const [y, m, t] = d.split("-"); return `${+t}.${+m}.`; };
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  async function copyText(btn, text) {
+    const old = btn.textContent;
+    try { await navigator.clipboard.writeText(text); btn.textContent = "Kopiert ✓"; }
+    catch (e) { btn.textContent = "Bitte von Hand kopieren"; }
+    setTimeout(() => btn.textContent = old, 1800);
+  }
+
+  function media(p) {
+    if (p.type === "video") {
+      return `<video class="vid" controls playsinline preload="none" poster="${esc(p.poster)}" aria-label="Video: ${esc(p.topic)}"><source src="${esc(p.video)}" type="video/mp4"></video>
+        <p class="vmeta">Animiertes Video · ${String(p.duration).replace(".", ",")} Sekunden · mit Musik</p>`;
+    }
+    return `<div class="cwrap">
+        <div class="track" tabindex="0" aria-label="Folien: ${esc(p.topic)}">
+          ${p.images.map((src, i) => `<img src="${esc(src)}" alt="Folie ${i + 1} von ${p.images.length}" ${i > 1 ? 'loading="lazy"' : ""}>`).join("")}
+        </div>
+        <div class="nav"><button data-dir="-1" aria-label="Vorherige Folie">‹</button><button data-dir="1" aria-label="Nächste Folie">›</button><span>${p.images.length} Folien</span></div>
+      </div>`;
+  }
+
+  function render(w) {
+    const nv = w.posts.filter(p => p.type === "video").length;
+    $("bname").textContent = w.brand;
+    $("title").textContent = `Deine erste Woche: ${w.posts.length} Beiträge`;
+    $("meta").textContent = `${w.week_label} · ${nv} animierte Videos, ${w.posts.length - nv} Karussells`;
+    const open = w.posts.filter(p => p.status !== "geplant").length;
+    $("status").textContent = open === 0 ? "Alle Beiträge sind geplant"
+      : open === w.posts.length ? "Wartet auf deine Freigabe"
+      : `${w.posts.length - open} geplant · ${open} ${open === 1 ? "wartet" : "warten"} auf deine Freigabe`;
+    $("pname").textContent = w.profile.display_name;
+    $("pbio").textContent = w.profile.bio;
+
+    $("strip").innerHTML = w.posts.map(p =>
+      `<button data-go="p-${esc(p.id)}"><img src="${esc(p.type === "video" ? p.poster : p.images[0])}" alt="${p.type === "video" ? "Video" : "Titelbild"}: ${esc(p.topic)}"><span class="kind">${p.type === "video" ? "▶ Video" : "Karussell"}</span><span class="d"><b>${esc(p.weekday)} ${day(p.date)}</b> · ${esc(p.time)}</span></button>`
+    ).join("");
+
+    $("list").innerHTML = w.posts.map(p => `
+      <article class="post" id="p-${esc(p.id)}">
+        <div class="phead"><span class="when">${esc(p.weekday)} ${day(p.date)} · ${esc(p.time)} Uhr</span>
+          <span class="chip ${p.type === "video" ? "v" : ""}">${p.type === "video" ? "Video" : "Karussell"}</span>
+          <span class="st ${p.status === "geplant" ? "ok" : "wait"}">${p.status === "geplant" ? "Geplant ✓" : "Wartet auf Freigabe"}</span></div>
+        <h3>${esc(p.topic)}</h3>
+        ${media(p)}
+        <p class="cap">${esc(p.caption)}</p>
+        <p class="tags">${esc(p.hashtags.join(" "))}</p>
+        <button class="copy" data-cap="${esc(p.id)}">Beschreibung + Hashtags kopieren</button>
+        <details class="src"><summary>Quellen im Detail</summary><ul>${p.sources.map(s => `<li>${esc(s)}</li>`).join("")}</ul></details>
+      </article>`).join("");
+
+    const byId = Object.fromEntries(w.posts.map(p => [p.id, p]));
+    document.addEventListener("click", e => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.go) $(b.dataset.go)?.scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+      if (b.dataset.dir) {
+        const tr = b.closest(".cwrap").querySelector(".track");
+        const step = tr.querySelector("img").getBoundingClientRect().width + 10;
+        tr.scrollBy({ left: step * +b.dataset.dir, behavior: reduce ? "auto" : "smooth" });
+      }
+      if (b.dataset.cap) { const p = byId[b.dataset.cap]; copyText(b, `${p.caption}\n\n${p.hashtags.join(" ")}`); }
+      if (b.dataset.copy) copyText(b, $(b.dataset.copy).textContent);
+    });
+    document.addEventListener("keydown", e => {
+      const tr = e.target.closest?.(".track");
+      if (!tr || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      e.preventDefault();
+      const step = tr.querySelector("img").getBoundingClientRect().width + 10;
+      tr.scrollBy({ left: e.key === "ArrowRight" ? step : -step, behavior: reduce ? "auto" : "smooth" });
+    });
+  }
+
+  fetch("week.json").then(r => r.json()).then(render).catch(() => {
+    $("meta").textContent = "Der Wochenplan konnte nicht geladen werden. Lade die Seite bitte neu.";
+  });
+}
+</script>
+</body>
+</html>
