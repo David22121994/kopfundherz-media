@@ -156,7 +156,7 @@ function solstice(t) {
   if (a > 0) {
     const off = (1 - eo(seg(t, 0.2, 0.9))) * 40;
     pill('WINTERSONNENWENDE', 96, 540 + off, a);
-    let y = txt('Heute ist der kürzeste Tag des Jahres.', {y: 620 + off, size: 120, alpha: a, hl: ['kürzeste']});
+    let y = txt('Morgen ist der kürzeste Tag des Jahres.', {y: 620 + off, size: 120, alpha: a, hl: ['kürzeste']});
     txt('Montag, 21. Dezember · Sonnenwende um 21:50 Uhr', {y: y + 24, size: 44, family: 'Inter', weight: 600, color: DIM, alpha: a * sm(seg(t, 0.9, 1.5))});
     sunGlow(540, 1560 + (1 - eo(seg(t, 0.4, 2.2))) * 200, 120, a * 0.9);
   }
@@ -238,7 +238,7 @@ function solstice(t) {
     sunGlow(540, lerp(1500, 1160, rise), 130, d);
     g.save(); g.globalAlpha = d; g.fillStyle = 'rgba(8,12,30,0.95)'; g.fillRect(0, 1300, W, 620);
     g.strokeStyle = 'rgba(245,247,255,0.5)'; g.lineWidth = 3; g.beginPath(); g.moveTo(80, 1300); g.lineTo(1000, 1300); g.stroke(); g.restore();
-    txt('Die gute Nachricht: Ab morgen werden die Tage wieder länger.', {y: 470, size: 92, alpha: d, hl: ['länger.']});
+    txt('Die gute Nachricht: Ab Dienstag werden die Tage wieder länger.', {y: 470, size: 92, alpha: d, hl: ['länger.']});
   }
   endCard(t, 22.2, 'für jeden Tag ein Staunen über das Weltall.', 'US Naval Observatory (Zeitpunkt); sterngucker.de (Sonnenstand)');
 }
