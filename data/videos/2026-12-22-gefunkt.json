@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-22-gefunkt",
+ "date": "2026-12-22",
+ "time": "18:00",
+ "cluster": "Zeichen von Verliebtheit & Crush",
+ "title": "3 Zeichen, dass es zwischen euch gefunkt hat (laut Psychologie)",
+ "caption": "Hat es gefunkt? 💘 Die Forschung kennt 3 Zeichen: längere Blicke, unbewusstes Spiegeln und Persönliches erzählen. Welches Zeichen kennst du: 1, 2 oder 3? 👇",
+ "hashtags": [
+  "#verliebt",
+  "#liebe",
+  "#psychologie",
+  "#crush",
+  "#kopfundherz"
+ ],
+ "source": "Rubin (1970); Chartrand & Bargh (1999); Lakin & Chartrand (2003); Collins & Miller (1994)",
+ "video": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Verliebt?",
+    "title": "3 Zeichen, dass es zwischen euch <em>gefunkt</em> hat",
+    "ill": "spark_hook",
+    "d": 3.9,
+    "ev": [
+     [
+      1.4,
+      "chime"
+     ]
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Zeichen 1",
+    "title": "Ihr schaut euch <em>länger</em> an",
+    "ill": "gaze",
+    "d": 6.6,
+    "textStart": 1.6,
+    "text": "In einem Experiment von 1970 sahen sich Paare, die sich sehr liebten, länger in die Augen als Paare, die sich weniger liebten."
+   },
+   {
+    "type": "ill",
+    "label": "Zeichen 2",
+    "title": "Ihr <em>spiegelt</em> euch",
+    "ill": "mirror",
+    "d": 7.0,
+    "textStart": 1.9,
+    "text": "Wer sich mit jemandem verbinden will, ahmt Haltung und Gesten oft unbewusst nach. Psychologen nennen das den Chamäleon-Effekt."
+   },
+   {
+    "type": "ill",
+    "label": "Zeichen 3",
+    "title": "Ihr erzählt euch <em>Persönliches</em>",
+    "ill": "share",
+    "d": 7.0,
+    "textStart": 2.2,
+    "text": "Menschen öffnen sich eher denen, die sie mögen. Und wer sich öffnet, wird oft mehr gemocht, so eine Auswertung vieler Studien.",
+    "ev": [
+     [
+      3.3,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "type": "tip",
+    "label": "Wichtig",
+    "cardTitle": "Zeichen, keine Garantie",
+    "d": 6.0,
+    "body": "Manche sind einfach schüchtern oder sehr offen. Ob jemand Gefühle hat, erfährst du am sichersten, wenn du fragst."
+   },
+   {
+    "type": "end",
+    "title": "Welches Zeichen kennst du? Schreib <em>1, 2 oder 3</em>",
+    "d": 5.4,
+    "cta": "Folge <em>Kopf & Herz</em> für mehr über Liebe und Beziehungen.",
+    "source": "Rubin (1970); Chartrand & Bargh (1999); Lakin & Chartrand (2003); Collins & Miller (1994)"
+   }
+  ]
+ }
+}

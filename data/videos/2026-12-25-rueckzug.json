@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-25-rueckzug",
+ "date": "2026-12-25",
+ "time": "11:00",
+ "cluster": "Verhalten des Partners entschlüsseln / Prägung",
+ "title": "Es wird gerade schön und er zieht sich zurück? Das sagt die Bindungsforschung",
+ "caption": "Es wird gerade richtig schön und plötzlich geht er auf Abstand? 🫣 Die Bindungsforschung kennt einen möglichen Grund. Wichtig: keine Diagnose, nur ein Denkanstoß. Kennst du das von dir (1) oder von deinem Partner (2)? 👇",
+ "hashtags": [
+  "#beziehung",
+  "#bindungsangst",
+  "#liebe",
+  "#psychologie",
+  "#kopfundherz"
+ ],
+ "source": "Mikulincer & Shaver (2003, 2016); Edelstein & Shaver (2004); Overall, Simpson & Struthers (2013), Journal of Personality and Social Psychology",
+ "video": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Beziehung",
+    "title": "Es wird gerade schön und er <em>zieht sich zurück</em>?",
+    "ill": "retreat_hook",
+    "d": 4.0
+   },
+   {
+    "type": "term",
+    "label": "Ein möglicher Grund",
+    "lead": "Bindungsforscher nennen das",
+    "term": "Bindungs­vermeidung",
+    "ill": "space",
+    "d": 7.6,
+    "text": "Manchen Menschen wird viel Nähe schnell zu eng. Dann brauchen sie Abstand. Das heißt nicht, dass ihnen der andere egal ist."
+   },
+   {
+    "type": "choices",
+    "label": "Typisch",
+    "title": "So schaffen manche Abstand",
+    "first": 0.8,
+    "every": 1.4,
+    "d": 7.4,
+    "items": [
+     {
+      "head": "Gefühle herunterspielen",
+      "icon": "minus",
+      "color": "#2F7F86"
+     },
+     {
+      "head": "Sich in Arbeit oder Hobbys stürzen",
+      "icon": "minus",
+      "color": "#2F7F86"
+     },
+     {
+      "head": "Wenig Persönliches erzählen",
+      "icon": "minus",
+      "color": "#2F7F86"
+     }
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Woher kommt das?",
+    "title": "Oft früh <em>gelernt</em>",
+    "ill": "origin",
+    "d": 6.8,
+    "textStart": 2.0,
+    "text": "Die Bindungsforschung geht davon aus: Wer früh erlebt, dass Nähe wenig Antwort bekommt, lernt oft, eigene Bedürfnisse herunterzufahren."
+   },
+   {
+    "type": "tip",
+    "label": "Was helfen kann",
+    "cardTitle": "Sanft statt Druck",
+    "d": 7.0,
+    "body": "Bei 180 Paaren wurden Ärger und Rückzug kleiner, wenn der Partner im Streit sanfter wurde: ruhig bleiben, Verständnis zeigen."
+   },
+   {
+    "type": "end",
+    "title": "Kennst du das von dir oder deinem Partner? Schreib <em>1 oder 2</em>",
+    "d": 5.6,
+    "cta": "Keine Diagnose, nur ein Denkanstoß. Folge <em>Kopf & Herz</em> für mehr.",
+    "source": "Mikulincer & Shaver (2003, 2016); Edelstein & Shaver (2004); Overall, Simpson & Struthers (2013)"
+   }
+  ]
+ }
+}

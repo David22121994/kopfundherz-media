@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-24-geschenk",
+ "date": "2026-12-24",
+ "time": "10:00",
+ "cluster": "Liebes-Weisheit mit Forschung",
+ "title": "Freut sie sich über ein teures Geschenk mehr? Was Studien zeigen",
+ "caption": "Frohe Weihnachten 🎄 Teurer = mehr Freude? Studien sagen: Beschenkte sehen das nicht so. Was zählt, ist ein Geschenk, das wirklich passt. Was ist dir wichtiger: Preis (1) oder Gedanke (2)? 🎁",
+ "hashtags": [
+  "#weihnachten",
+  "#geschenke",
+  "#liebe",
+  "#psychologie",
+  "#kopfundherz"
+ ],
+ "source": "Flynn & Adams (2009); Gino & Flynn (2011), Journal of Experimental Social Psychology",
+ "video": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Heiligabend",
+    "title": "Freut sie sich über ein <em>teures</em> Geschenk mehr?",
+    "ill": "gift_hook",
+    "d": 3.8
+   },
+   {
+    "type": "ill",
+    "label": "Die Studie",
+    "title": "Schenkende glauben: teurer heißt dankbarer",
+    "ill": "givers",
+    "d": 6.6,
+    "textStart": 2.2,
+    "text": "Forschende der Stanford University befragten Schenkende und Beschenkte, etwa zu Geburtstagsgeschenken und Verlobungsringen."
+   },
+   {
+    "type": "ill",
+    "label": "Das Ergebnis",
+    "title": "Beschenkte sehen das <em>nicht</em> so",
+    "ill": "receivers",
+    "d": 5.8,
+    "textStart": 2.0,
+    "text": "Wie dankbar sie sich fühlten, hing nicht mit dem Preis zusammen.",
+    "ev": [
+     [
+      0.9,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Was stattdessen zählt",
+    "title": "Wünsche <em>ernst</em> nehmen",
+    "ill": "wish",
+    "d": 7.0,
+    "textStart": 2.6,
+    "text": "In einer weiteren Studie freuten sich Beschenkte mehr über Geschenke, die sie sich gewünscht hatten, als über Überraschungen.",
+    "ev": [
+     [
+      3.4,
+      "chime"
+     ]
+    ]
+   },
+   {
+    "type": "tip",
+    "label": "Für heute",
+    "cardTitle": "Zuhören statt Preis",
+    "d": 5.6,
+    "body": "Ein Geschenk muss nicht teuer sein. Es freut am meisten, wenn es zeigt: Ich habe dir zugehört."
+   },
+   {
+    "type": "end",
+    "title": "Frohe Weihnachten! Preis oder Gedanke? Schreib <em>1 oder 2</em>",
+    "d": 5.4,
+    "cta": "Folge <em>Kopf & Herz</em> für mehr über Liebe und Beziehungen.",
+    "source": "Flynn & Adams (2009); Gino & Flynn (2011), Journal of Experimental Social Psychology"
+   }
+  ]
+ }
+}

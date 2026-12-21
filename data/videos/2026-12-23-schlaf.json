@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-23-schlaf",
+ "date": "2026-12-23",
+ "time": "18:00",
+ "cluster": "Alltagsverhalten im Miteinander erklärt",
+ "title": "Schläfst du neben deinem Partner besser? Das hat ein Schlaflabor gemessen",
+ "caption": "Schläfst du neben deinem Partner besser? 😴 Ein Schlaflabor in Kiel hat es gemessen: mehr Traumschlaf und Schlafphasen im Gleichtakt, aber ein unruhigerer Körper. Schlaft ihr lieber zusammen (1) oder getrennt (2)? 👇",
+ "hashtags": [
+  "#schlaf",
+  "#beziehung",
+  "#paare",
+  "#psychologie",
+  "#kopfundherz"
+ ],
+ "source": "Drews u. a. (2020), Frontiers in Psychiatry",
+ "video": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Alltag",
+    "title": "Schläfst du neben deinem Partner <em>besser</em>?",
+    "ill": "sleep_hook",
+    "d": 3.8
+   },
+   {
+    "type": "ill",
+    "label": "Das Experiment",
+    "title": "12 Paare, 4 Nächte im <em>Schlaflabor</em>",
+    "ill": "sleeplab",
+    "d": 6.2,
+    "textStart": 1.6,
+    "text": "Forschende in Kiel maßen den Schlaf genau: Nächte allein und Nächte zu zweit im selben Bett."
+   },
+   {
+    "type": "ill",
+    "label": "Ergebnis 1",
+    "title": "Zu zweit gab es mehr <em>Traumschlaf</em>",
+    "ill": "rem_bars",
+    "d": 7.2,
+    "textStart": 2.2,
+    "text": "Rund 10 % mehr REM-Schlaf, und er wurde seltener unterbrochen. In dieser Phase träumen wir am lebhaftesten.",
+    "ev": [
+     [
+      0.5,
+      "rise"
+     ]
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Aber",
+    "title": "Der Körper ist <em>unruhiger</em>",
+    "ill": "restless",
+    "d": 5.8,
+    "textStart": 1.4,
+    "text": "Zu zweit bewegten sich Arme und Beine häufiger. Den Traumschlaf störte das nicht."
+   },
+   {
+    "type": "stat",
+    "label": "Ergebnis 2",
+    "title": "Eure Schlafphasen laufen im <em>Gleichtakt</em>",
+    "d": 8.0,
+    "every": 1.5,
+    "items": [
+     {
+      "value": 47,
+      "caption": "der Nacht im Gleichtakt, wenn sie zusammen schliefen",
+      "color": "#2F7F86"
+     },
+     {
+      "value": 37,
+      "caption": "wenn jeder allein schlief",
+      "color": "#AEB4BB"
+     }
+    ],
+    "note": "Je tiefer die Paare ihre Beziehung einschätzten, desto stärker war der Gleichtakt."
+   },
+   {
+    "type": "tip",
+    "label": "Gut zu wissen",
+    "cardTitle": "Kleine Studie",
+    "d": 6.0,
+    "body": "Nur 12 junge, gesunde Paare. Schlaft ihr getrennt besser, zum Beispiel wegen Schnarchen, ist das völlig okay."
+   },
+   {
+    "type": "end",
+    "title": "Zusammen oder getrennt schlafen? Schreib <em>1 oder 2</em>",
+    "d": 5.4,
+    "cta": "Folge <em>Kopf & Herz</em> für mehr über Liebe und Beziehungen.",
+    "source": "Drews u. a. (2020), Frontiers in Psychiatry; Universität Kiel"
+   }
+  ]
+ }
+}
