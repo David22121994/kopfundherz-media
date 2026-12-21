@@ -1,31 +1,109 @@
 {
-  "id": "2026-12-21-gute-nachrichten",
-  "date": "2026-12-21",
-  "time": "18:00",
-  "cluster": "Verhalten des Partners entschlüsseln",
-  "title": "Du hast gute Nachrichten – wie reagiert er? Nur 1 von 4 Reaktionen stärkt die Liebe",
-  "caption": "„Ich hab den Job!“ 🎉 Und dann? Wie dein Partner auf gute Nachrichten reagiert, sagt laut Studien viel über eure Beziehung, sogar mehr als seine Reaktion auf schlechte. Welche Reaktion kennst du: 1, 2, 3 oder 4? 👇",
-  "hashtags": ["#beziehung", "#liebe", "#partnerschaft", "#psychologie", "#kopfundherz"],
-  "source": "Gable, Reis, Impett & Asher (2004) und Gable, Gonzaga & Strachman (2006), Journal of Personality and Social Psychology",
-  "video": {
-    "scenes": [
-      {"type": "hook", "kicker": "Beziehung", "title": "Du hast gute Nachrichten. Wie <em>reagiert</em> er?", "ill": "news_hook", "d": 3.9, "ev": [[0.75, "chime"]]},
-      {"type": "choices", "label": "4 typische Reaktionen", "title": "Welche kennst du?", "first": 0.7, "every": 1.7, "d": 9.4,
-        "items": [
-          {"head": "„Wow! Erzähl, wie lief das Gespräch?“", "text": "begeistert nachfragen", "color": "#2F7F86"},
-          {"head": "„Schön.“", "text": "freundlich, aber knapp", "color": "#AEB4BB"},
-          {"head": "„Und dann arbeitest du noch mehr?“", "text": "das Haar in der Suppe suchen", "color": "#E8604C"},
-          {"head": "„Was gibt’s eigentlich zum Essen?“", "text": "das Thema wechseln", "color": "#1E2A3A"}
-        ]},
-      {"type": "ill", "label": "Die Forschung", "title": "Nur Reaktion 1 <em>stärkt</em> die Beziehung", "ill": "news_good", "d": 7.2, "textStart": 1.8,
-        "text": "In Studien der Psychologin Shelly Gable ging nur begeistertes Nachfragen mit mehr Zufriedenheit, Nähe und Vertrauen einher. Schon ein knappes „Schön.“ schnitt schlecht ab.", "ev": [[1.3, "pop"]]},
-      {"type": "ill", "label": "Das Überraschende", "title": "Gute Nachrichten zählen <em>mehr</em> als schlechte", "ill": "news_scale", "d": 7.6, "textStart": 2.0,
-        "text": "Bei 79 Paaren sagte die Reaktion auf gute Nachrichten zwei Monate später mehr über Zufriedenheit und Trennungen aus als die Reaktion auf schlechte.", "ev": [[1.2, "pop"]]},
-      {"type": "tip", "label": "Probier’s heute aus", "cardTitle": "Nachfragen statt nicken", "d": 6.2,
-        "body": "Erzählt dir jemand etwas Schönes, frag nach: „Wie hast du davon erfahren? Wie fühlt sich das an?“"},
-      {"type": "end", "title": "Wie reagiert dein Partner meistens? Schreib <em>1, 2, 3 oder 4</em>", "d": 5.4,
-        "cta": "Folge <em>Kopf & Herz</em> für mehr über Liebe und Beziehungen.",
-        "source": "Gable, Reis, Impett & Asher (2004); Gable, Gonzaga & Strachman (2006), Journal of Personality and Social Psychology"}
+ "id": "2026-12-21-gute-nachrichten",
+ "date": "2026-12-21",
+ "time": "18:00",
+ "cluster": "Verhalten des Partners entschlüsseln",
+ "title": "Du hast gute Nachrichten – wie reagiert er? Nur 1 von 4 Reaktionen stärkt die Liebe",
+ "caption": "„Ich hab den Job!“ 🎉 Und dann? Wie dein Partner auf gute Nachrichten reagiert, sagt laut Studien viel über eure Beziehung, sogar mehr als seine Reaktion auf schlechte. Welche Reaktion kennst du: 1, 2, 3 oder 4? 👇",
+ "hashtags": [
+  "#beziehung",
+  "#liebe",
+  "#partnerschaft",
+  "#psychologie",
+  "#kopfundherz"
+ ],
+ "source": "Gable, Reis, Impett & Asher (2004) und Gable, Gonzaga & Strachman (2006), Journal of Personality and Social Psychology",
+ "video": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Beziehung",
+    "title": "Du hast gute Nachrichten. Wie <em>reagiert</em> er?",
+    "ill": "news_hook",
+    "d": 3.9,
+    "ev": [
+     [
+      0.75,
+      "chime"
+     ]
     ]
-  }
+   },
+   {
+    "type": "choices",
+    "label": "4 typische Reaktionen",
+    "title": "Welche kennst du?",
+    "first": 0.7,
+    "every": 1.7,
+    "d": 9.4,
+    "items": [
+     {
+      "head": "„Wow! Erzähl, wie lief das Gespräch?“",
+      "text": "begeistert nachfragen",
+      "color": "#2F7F86"
+     },
+     {
+      "head": "„Schön.“",
+      "text": "freundlich, aber knapp",
+      "color": "#AEB4BB"
+     },
+     {
+      "head": "„Und dann arbeitest du noch mehr?“",
+      "text": "das Haar in der Suppe suchen",
+      "color": "#E8604C"
+     },
+     {
+      "head": "„Was gibt’s eigentlich zum Essen?“",
+      "text": "das Thema wechseln",
+      "color": "#1E2A3A"
+     }
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Die Forschung",
+    "title": "Nur Reaktion 1 <em>stärkt</em> die Beziehung",
+    "ill": "news_good",
+    "d": 7.2,
+    "textStart": 1.8,
+    "text": "In Studien der Psychologin Shelly Gable ging nur begeistertes Nachfragen mit mehr Zufriedenheit, Nähe und Vertrauen einher. Schon ein knappes „Schön.“ schnitt schlecht ab.",
+    "ev": [
+     [
+      1.3,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "type": "ill",
+    "label": "Das Überraschende",
+    "title": "Gute Nachrichten zählen <em>mehr</em> als schlechte",
+    "ill": "news_scale",
+    "d": 7.6,
+    "textStart": 2.0,
+    "text": "Bei 79 Paaren sagte die Reaktion auf gute Nachrichten zwei Monate später mehr über Zufriedenheit und Trennungen aus als die Reaktion auf schlechte.",
+    "ev": [
+     [
+      1.2,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "type": "tip",
+    "label": "Probier’s heute aus",
+    "cardTitle": "Nachfragen statt nicken",
+    "d": 6.2,
+    "body": "Erzählt dir jemand etwas Schönes, frag nach: „Wie hast du davon erfahren? Wie fühlt sich das an?“"
+   },
+   {
+    "type": "end",
+    "title": "Wie reagiert dein Partner meistens? Schreib <em>1, 2, 3 oder 4</em>",
+    "d": 5.4,
+    "cta": "Folge <em>Kopf & Herz</em> für mehr über Liebe und Beziehungen.",
+    "source": "Gable, Reis, Impett & Asher (2004); Gable, Gonzaga & Strachman (2006), Journal of Personality and Social Psychology"
+   }
+  ]
+ },
+ "status": "geplant",
+ "metricool_id": 478809527
 }
