@@ -1,0 +1,279 @@
+{
+ "id": "mojito",
+ "topic": "Der perfekte Mojito",
+ "tiktok_title": "Der perfekte Mojito in 4 Schritten 🍃",
+ "caption": "Der Mojito ist einfacher, als du denkst 🍃 Minze, Zucker und Limette sanft andrücken (nicht zerreiben, sonst wird's bitter), Eis drauf, Rum dazu, mit Soda auffüllen. Ohne Alkohol? Rum weglassen und mehr Soda nehmen. Welchen Klassiker soll ich als Nächstes zeigen? 👇\n\nRezept nach IBA (International Bartenders Association). Genieß verantwortungsvoll.",
+ "hashtags": [
+  "#mojito",
+  "#cocktail",
+  "#cocktailrezept",
+  "#drinks",
+  "#cocktailsunddrinks"
+ ],
+ "sources": [
+  "IBA – Mojito: 45 ml weißer kubanischer Rum, 20 ml frischer Limettensaft, 6 Minzzweige, 2 TL weißer Rohrzucker, Sodawasser; Minze mit Zucker und Limettensaft vermischen, Spritzer Soda, Glas mit Eis füllen, Rum dazu, mit Soda auffüllen, leicht umrühren",
+  "Fotos und Videoclips: Pexels (Pexels-Lizenz)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "../../stock/mojito/11009215.jpg",
+   "focus": "50% 30%",
+   "kicker": "Klassiker",
+   "title": "Der perfekte <em>Mojito</em>",
+   "sub": "So gelingt er wie in der Bar – in 4 Schritten."
+  },
+  {
+   "type": "ingredients",
+   "photo": "../../stock/mojito/4051212.jpg",
+   "focus": "50% 20%",
+   "shade": "none",
+   "title": "Zutaten für 1 Glas",
+   "items": [
+    [
+     "4,5 cl",
+     "weißer Rum"
+    ],
+    [
+     "2 cl",
+     "frischer Limettensaft"
+    ],
+    [
+     "6",
+     "Minzzweige"
+    ],
+    [
+     "2 TL",
+     "weißer Rohrzucker"
+    ],
+    [
+     "",
+     "Sodawasser zum Auffüllen"
+    ],
+    [
+     "",
+     "Eis, am besten Crushed Ice"
+    ]
+   ]
+  },
+  {
+   "type": "step",
+   "photo": "../../stock/mojito/5897295.jpg",
+   "focus": "40% 40%",
+   "label": "Schritt 1",
+   "title": "Minze, Zucker und Limettensaft ins Glas",
+   "body": "Mit dem Stößel sanft andrücken, bis die Minze duftet.",
+   "tip": "<b>Tipp:</b> Nicht zerreiben – sonst wird es bitter."
+  },
+  {
+   "type": "step",
+   "photo": "../../stock/mojito/7491891.jpg",
+   "focus": "50% 40%",
+   "label": "Schritt 2",
+   "title": "Spritzer Soda, dann Eis",
+   "body": "Das Glas bis oben mit Eis füllen."
+  },
+  {
+   "type": "step",
+   "photo": "../../stock/mojito/36593623.jpg",
+   "focus": "50% 45%",
+   "label": "Schritt 3",
+   "title": "Rum dazu, mit Soda auffüllen",
+   "body": "Den Rum über das Eis gießen und mit kaltem Soda auffüllen."
+  },
+  {
+   "type": "step",
+   "photo": "../../stock/mojito/27367754.jpg",
+   "focus": "50% 45%",
+   "label": "Schritt 4",
+   "title": "Kurz umrühren, garnieren",
+   "body": "Einmal sanft umrühren. Ein Minzzweig und eine Limettenscheibe obendrauf – fertig."
+  },
+  {
+   "type": "step",
+   "photo": "../../stock/mojito/11009216.jpg",
+   "focus": "55% 50%",
+   "label": "Ohne Alkohol",
+   "title": "Der <em>Virgin Mojito</em>",
+   "body": "Rum einfach weglassen und mit etwas mehr Soda auffüllen. Schmeckt genauso frisch."
+  },
+  {
+   "type": "end",
+   "photo": "../../stock/mojito/7259052.jpg",
+   "focus": "50% 40%",
+   "shade": "all",
+   "cta": "für Drinks, die zu Hause gelingen.",
+   "fine": "<b>Rezept:</b> nach IBA (International Bartenders Association)\n<b>Fotos:</b> Pexels\nGenieß verantwortungsvoll – Spirituosen erst ab 18."
+  }
+ ],
+ "video": {
+  "tiktok_title": "Mojito wie in der Bar – in 30 Sekunden 🍃",
+  "scenes": [
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/11009215.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "dur": 3.6,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "text": {
+     "type": "cover",
+     "kicker": "Klassiker",
+     "title": "Der perfekte <em>Mojito</em>",
+     "sub": "So gelingt er wie in der Bar – in 4 Schritten."
+    }
+   },
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/4051212.jpg",
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "dur": 4.8,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "text": {
+     "type": "ingredients",
+     "shade": "none",
+     "title": "Zutaten für 1 Glas",
+     "items": [
+      [
+       "4,5 cl",
+       "weißer Rum"
+      ],
+      [
+       "2 cl",
+       "frischer Limettensaft"
+      ],
+      [
+       "6",
+       "Minzzweige"
+      ],
+      [
+       "2 TL",
+       "weißer Rohrzucker"
+      ],
+      [
+       "",
+       "Sodawasser zum Auffüllen"
+      ],
+      [
+       "",
+       "Eis, am besten Crushed Ice"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/5897295.jpg",
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "dur": 3.8,
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "text": {
+     "type": "step",
+     "label": "Schritt 1",
+     "title": "Minze, Zucker und Limettensaft ins Glas",
+     "body": "Mit dem Stößel sanft andrücken, bis die Minze duftet.",
+     "tip": "<b>Tipp:</b> Nicht zerreiben – sonst wird es bitter."
+    }
+   },
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/7491891.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "dur": 3.0,
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "text": {
+     "type": "step",
+     "label": "Schritt 2",
+     "title": "Spritzer Soda, dann Eis",
+     "body": "Das Glas bis oben mit Eis füllen."
+    }
+   },
+   {
+    "kind": "clip",
+    "src": "../../stock/videos/5057311.mp4",
+    "start": 1.0,
+    "dur": 4.0,
+    "text": {
+     "type": "step",
+     "label": "Schritt 3",
+     "title": "Rum dazu, mit Soda auffüllen",
+     "body": "Den Rum über das Eis gießen und mit kaltem Soda auffüllen."
+    }
+   },
+   {
+    "kind": "clip",
+    "src": "../../stock/videos/5501757.mp4",
+    "start": 6.0,
+    "dur": 4.4,
+    "text": {
+     "type": "step",
+     "label": "Schritt 4",
+     "title": "Kurz umrühren, garnieren",
+     "body": "Einmal sanft umrühren. Ein Minzzweig und eine Limettenscheibe obendrauf – fertig."
+    }
+   },
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/11009216.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "dur": 3.4,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "text": {
+     "type": "step",
+     "label": "Ohne Alkohol",
+     "title": "Der <em>Virgin Mojito</em>",
+     "body": "Rum einfach weglassen und mit etwas mehr Soda auffüllen. Schmeckt genauso frisch."
+    }
+   },
+   {
+    "kind": "photo",
+    "src": "../../stock/mojito/7259052.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "dur": 3.4,
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "darken": 0.45,
+    "text": {
+     "type": "end",
+     "shade": "none",
+     "cta": "für Drinks, die zu Hause gelingen.",
+     "fine": "<b>Rezept:</b> nach IBA (International Bartenders Association)\n<b>Fotos:</b> Pexels\nGenieß verantwortungsvoll – Spirituosen erst ab 18."
+    }
+   }
+  ]
+ }
+}
