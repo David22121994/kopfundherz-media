@@ -1,0 +1,94 @@
+{
+  "brand": "AllWissen",
+  "handle": "@allwissen",
+  "week_start": "2026-12-28",
+  "week_label": "28. Dezember 2026 – 3. Januar 2027",
+  "profile": {
+    "display_name": "AllWissen | Weltall",
+    "bio": "Das Weltall in Zahlen und Vergleichen 🪐 Jeden Tag ein Staunen – mit Quellen."
+  },
+  "posts": [
+    {
+      "id": "2026-12-28-auto-sonne",
+      "type": "video",
+      "video_id": "cartrip",
+      "duration": 29.0,
+      "date": "2026-12-28",
+      "weekday": "Mo",
+      "time": "18:00",
+      "topic": "Mit dem Auto zur Sonne: Fahrzeiten mit 100 km/h",
+      "status": "wartet",
+      "caption": "Stell dir vor, du fährst mit 100 km/h los, ohne eine einzige Pause 🚗 Bis zum Mond bräuchtest du rund 160 Tage. Bis zur Sonne rund 171 Jahre. Bis zum Neptun über 5.100 Jahre und bis zum nächsten Stern fast 46 Millionen Jahre. Das Licht schafft die Strecke zur Sonne in 8 Minuten und 20 Sekunden ✨ Was hättest du für die Sonne geschätzt?\n\nQuellen: NASA, Smithsonian; Fahrzeiten selbst berechnet",
+      "hashtags": [
+        "#weltall",
+        "#sonne",
+        "#gedankenexperiment",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA: mittlere Entfernung zum Mond 384.400 km",
+        "NASA Planetary Fact Sheet: mittlerer Abstand Erde–Sonne 149,6 Mio. km, Sonne–Neptun 4.515 Mio. km",
+        "NASA: Proxima Centauri 4,25 Lichtjahre; 1 Lichtjahr = 9,46 Billionen km",
+        "Smithsonian: Licht braucht von der Sonne zur Erde 8 min 20 s",
+        "Eigene Berechnung bei 100 km/h ohne Pause: Mond 3.844 h = 160 Tage; Sonne 1,5 Mio. h = 171 Jahre; Neptun rund 4,5 Mrd. km = 5.151 Jahre; Proxima Centauri rund 40 Billionen km = 45,9 Mio. Jahre"
+      ],
+      "tiktok_title": "Wie lange bräuchtest du mit dem Auto zur Sonne? 🚗"
+    },
+    {
+      "id": "2026-12-29-saturnringe",
+      "type": "video",
+      "video_id": "rings",
+      "duration": 29.0,
+      "date": "2026-12-29",
+      "weekday": "Di",
+      "time": "18:00",
+      "topic": "Saturns hauchdünne Ringe – und Saturn heute Abend am Himmel",
+      "status": "wartet",
+      "caption": "Saturns Ringe sind gigantisch 🪐 Von Rand zu Rand messen die Hauptringe rund 270.000 km. Das ist mehr als zwei Drittel der Strecke von der Erde zum Mond. Dick sind sie aber meist nur rund 10 Meter. Ein Blatt Papier mit diesen Proportionen wäre 2,7 Kilometer breit. Die Ringe bestehen aus Milliarden Brocken aus Eis und Gestein, vom Staubkorn bis zur Größe eines Hauses. Heute Abend siehst du Saturn gegen 18 Uhr hoch im Süden, als hellen, ruhig leuchtenden Punkt ✨ Hast du die Ringe schon einmal durch ein Teleskop gesehen?\n\nQuellen: NASA, PDS Ring-Moon Systems Node, Konica Minolta; Sichtbarkeit selbst berechnet",
+      "hashtags": [
+        "#saturn",
+        "#saturnringe",
+        "#weltall",
+        "#astronomie",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA (Saturn Facts): Die Hauptringe sind meist nur rund 10 m dick; sie bestehen aus Brocken aus Eis und Gestein, von Staubkorn- bis Hausgröße",
+        "PDS Ring-Moon Systems Node (NASA/SETI): Außenrand des A-Rings 136.770 km vom Saturnzentrum, also rund 273.500 km von Rand zu Rand",
+        "NASA: mittlere Entfernung Erde–Mond 384.400 km (273.540 / 384.400 = 0,71)",
+        "Konica Minolta (Datenblatt Kopierpapier 80 g/m²): Dicke 100 µm",
+        "Eigene Berechnung: 0,1 mm × 273.540 km / 10 m = 2,7 km; Saturn am 29.12.2026 um 18 Uhr MEZ rund 40° hoch im Süden, Helligkeit 0,8 mag (PyEphem, 51,2° N / 10,5° O)"
+      ],
+      "tiktok_title": "Saturns Ringe: 270.000 km breit, nur 10 Meter dick 🪐"
+    },
+    {
+      "id": "2026-12-30-neutronenstern",
+      "type": "video",
+      "video_id": "neutron",
+      "duration": 28.8,
+      "date": "2026-12-30",
+      "weekday": "Mi",
+      "time": "18:00",
+      "topic": "Neutronensterne: ein Würfelzucker so schwer wie ein Berg",
+      "status": "wartet",
+      "caption": "Neutronensterne gehören zu den extremsten Dingen im Weltall ✨ Sie haben mehr Masse als die Sonne, sind aber nur rund 20 km groß, so groß wie eine Stadt. Ein Würfelzucker aus ihrem Material würde auf der Erde rund 1 Milliarde Tonnen wiegen, so viel wie ein Berg. Und sie drehen sich rasend schnell: Der schnellste bekannte schafft 43.000 Umdrehungen pro Minute. Entstanden sind sie aus Riesensternen, die als Supernova explodiert sind 💥 Welcher Fakt ist für dich am verrücktesten?\n\nQuellen: NASA",
+      "hashtags": [
+        "#neutronenstern",
+        "#weltall",
+        "#astronomie",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Imagine the Universe: Neutronensterne sind rund 20 km groß, die Masse einer Sonne auf Stadtgröße zusammengepresst; ein Würfelzucker Neutronenstern-Materie wiegt auf der Erde rund 1 Billion kg (1 Milliarde Tonnen), etwa so viel wie ein Berg",
+        "NASA Science (Neutron Stars Are Weird): bis zu zwei Sonnenmassen in Stadtgröße; der schnellste bekannte Pulsar PSR J1748-2446ad dreht sich 43.000-mal pro Minute",
+        "NASA Science (What's Inside a Dead Star): typischer Neutronenstern rund 1,4 Sonnenmassen, entsteht aus Sternen mit etwa 8 bis 25 Sonnenmassen",
+        "Eigene Berechnung: 43.000 / 60 = 717 Umdrehungen pro Sekunde"
+      ],
+      "tiktok_title": "Ein Würfelzucker aus diesem Stern wiegt so viel wie ein Berg"
+    }
+  ],
+  "metricool_blog_id": 9099049,
+  "note": "AllWissen postet jeden Tag ein Video (keine Karussells); Feiertage (24.–26.12., 31.12., 1.1.) um 11:00, sonst 18:00."
+}

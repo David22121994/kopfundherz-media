@@ -2,7 +2,7 @@
   "brand": "AllWissen",
   "handle": "@allwissen",
   "week_start": "2026-12-21",
-  "week_label": "21.–25. Dezember 2026",
+  "week_label": "21.–27. Dezember 2026",
   "profile": {
     "display_name": "AllWissen | Weltall",
     "bio": "Das Weltall in Zahlen und Vergleichen 🪐 Jeden Tag ein Staunen – mit Quellen."
@@ -70,7 +70,7 @@
       "weekday": "Mo",
       "time": "18:00",
       "topic": "Zoom von der Erde bis ans Ende des beobachtbaren Universums",
-      "status": "geplant",
+      "status": "online",
       "caption": "Wie groß ist das Universum? Halt dich fest 🌌 Wir zoomen von der Erde über das Sonnensystem und die Milchstraße bis an den Rand des beobachtbaren Universums: über 90 Milliarden Lichtjahre Durchmesser. Und irgendwo mittendrin: wir 💫 Bis zu welcher Stufe konntest du noch folgen?\n\nQuellen: NASA, Goethe-Institut/NASA",
       "hashtags": [
         "#universum",
@@ -84,7 +84,116 @@
         "Goethe-Institut/NASA: Andromeda-Galaxie 2,5 Millionen Lichtjahre"
       ],
       "tiktok_title": "Wie groß ist das Universum? Halt dich fest 🌌",
-      "metricool_id": 478020061
+      "metricool_id": 478020061,
+      "tiktok_url": "https://www.tiktok.com/@allwissen60/video/7721807077395598614"
+    },
+    {
+      "id": "2026-12-24-supermond",
+      "type": "video",
+      "video_id": "supermoon",
+      "duration": 29.0,
+      "date": "2026-12-24",
+      "weekday": "Do",
+      "time": "11:00",
+      "topic": "Supermond an Heiligabend: der größte Vollmond des Jahres",
+      "status": "wartet",
+      "caption": "Heute Abend geht der größte Vollmond des Jahres auf 🌕 Er ist nur rund 356.740 km von uns entfernt. So nah war seit Januar 2018 kein Vollmond mehr. Verglichen mit dem kleinsten Vollmond des Jahres wirkt er fast 14 % größer und rund 30 % heller. Schau kurz nach Sonnenuntergang nach Nordosten: In Berlin geht er gegen 16:03 Uhr auf, in Köln gegen 16:41 Uhr. Den nächsten Vollmond an Heiligabend gibt es erst 2045 ✨ Kannst du ihn bei dir sehen?\n\nQuellen: NASA, Sky at Night Magazine, Sonntagsblatt/epd, eigene Berechnung",
+      "hashtags": [
+        "#supermond",
+        "#vollmond",
+        "#heiligabend",
+        "#astronomie",
+        "#allwissen"
+      ],
+      "sources": [
+        "Sky at Night Magazine (BBC): Vollmond am 24.12.2026 um 01:28 UT (= 02:28 MEZ), der erdnächste Vollmond seit Januar 2018",
+        "Sonntagsblatt/epd: Vollmond 2:28 Uhr MEZ in rund 356.740 km Abstand, Perigäum 9:29 Uhr MEZ in rund 356.650 km; Mondaufgang am 24.12.: Berlin 16:03, Hamburg 16:10, München 16:39, Köln 16:41 Uhr",
+        "NASA (Supermoons): Ein Vollmond in Erdnähe kann bis zu 14 % größer und 30 % heller wirken als der lichtschwächste Vollmond des Jahres",
+        "Südostschweiz: der nächste Vollmond an einem 24. Dezember erst 2045",
+        "Eigene Berechnung (PyEphem): kleinster Vollmond 2026 am 31. Mai in 406.135 km (Durchmesser 1,14-fach, Fläche/Helligkeit 1,30-fach); 384.400 km mittlerer Abstand (NASA) minus 356.740 km = rund 27.700 km; Aufgang im Nordosten (Azimut 43–49°); nächster Vollmond am 24.12. (MEZ) am 24.12.2045"
+      ],
+      "tiktok_title": "Heute Abend: der größte Vollmond des Jahres 🌕"
+    },
+    {
+      "id": "2026-12-25-james-webb",
+      "type": "video",
+      "video_id": "webb",
+      "duration": 29.2,
+      "date": "2026-12-25",
+      "weekday": "Fr",
+      "time": "11:00",
+      "topic": "5 Jahre James-Webb-Teleskop: Spiegel, Sonnenschild, Entfernung",
+      "status": "wartet",
+      "caption": "Heute vor 5 Jahren startete das James-Webb-Weltraumteleskop ins All 🔭 Am 25. Dezember 2021 hob es mit einer Ariane 5 in Kourou ab. Sein Spiegel ist 6,5 Meter breit und hauchdünn vergoldet: Insgesamt sind das nur rund 48 Gramm Gold, so viel wie ein Golfball. Sein Sonnenschild ist so groß wie ein Tennisplatz. Auf der Sonnenseite sind es rund 85 °C, auf der Schattenseite rund −233 °C. Webb arbeitet 1,5 Millionen km von der Erde entfernt und blickt über 13,5 Milliarden Jahre in die Vergangenheit ✨ Welches Webb-Bild hat dich am meisten beeindruckt?\n\nQuellen: NASA, ESA",
+      "hashtags": [
+        "#jameswebb",
+        "#weltraumteleskop",
+        "#weltall",
+        "#astronomie",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Webb Fact Sheet: Start 25.12.2021, 12:20 UTC mit Ariane 5 ECA; Spiegel 6,5 m aus 18 Segmenten, Beryllium mit Gold beschichtet, 48,25 g Gold (ein Golfball wiegt 45,9 g); Sonnenschild 21,197 × 14,162 m, so groß wie ein Tennisplatz, 5 Lagen; rund 85 °C auf der heißen, rund −233 °C auf der kalten Seite; 1,5 Mio. km von der Erde; Blick über 13,5 Mrd. Jahre zurück",
+        "NASA (Startmeldung): Start mit einer Ariane 5 von Europas Weltraumbahnhof in Französisch-Guayana (Kourou)",
+        "ESA: Rückblick auf den Start mit Ariane 5",
+        "NASA (Hubble Optics): Hubbles Hauptspiegel 2,4 m",
+        "Eigene Berechnung: 1,5 Mio. km sind 3,9-mal die mittlere Mondentfernung von 384.400 km"
+      ],
+      "tiktok_title": "Heute vor 5 Jahren startete James Webb 🔭"
+    },
+    {
+      "id": "2026-12-26-winzige-erde",
+      "type": "video",
+      "video_id": "tinyearth",
+      "duration": 28.8,
+      "date": "2026-12-26",
+      "weekday": "Sa",
+      "time": "11:00",
+      "topic": "So winzig ist die Erde wirklich: Erde, Jupiter, Sonne, Beteigeuze",
+      "status": "wartet",
+      "caption": "Du hältst die Erde für groß? 🌍 Jupiter ist rund 11-mal so breit. Die Sonne ist fast 10-mal so breit wie Jupiter, ihr Volumen entspricht 1,3 Millionen Erden. Und dann kommt Beteigeuze: rund 700-mal so groß wie die Sonne. An ihrer Stelle würde sie die Bahnen von Merkur, Venus, Erde und Mars verschlucken. Heute Abend kannst du sie selbst sehen: gegen 21 Uhr im Südosten, als rötlichen Stern links oberhalb der drei Gürtelsterne des Orion 🔭 Welcher Vergleich hat dich am meisten umgehauen?\n\nQuellen: NASA; Sichtbarkeit selbst berechnet",
+      "hashtags": [
+        "#größenvergleich",
+        "#beteigeuze",
+        "#weltall",
+        "#astronomie",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Planetary Fact Sheet: Durchmesser Erde 12.756 km, Jupiter 142.984 km (11,2-fach)",
+        "NASA (Sun Facts): Sonne rund 10-mal so breit wie Jupiter, 1,3 Millionen Erden füllen ihr Volumen; NASA NSSDC: Sonnendurchmesser 1.392.000 km, 109-mal die Erde",
+        "NASA Science: Beteigeuze rund 700-mal so groß wie die Sonne, orange-roter Überriese an der Schulter des Orion",
+        "NASA (Watch the Skies): an der Stelle der Sonne würde Beteigeuze die Bahnen von Merkur, Venus, Erde und Mars verschlucken",
+        "Eigene Berechnung (PyEphem, 51,2° N / 10,5° O): am 26.12.2026 um 21 Uhr MEZ steht Beteigeuze rund 34° hoch im Südosten (Azimut 125°), links oberhalb des Oriongürtels"
+      ],
+      "tiktok_title": "So winzig ist die Erde wirklich 🌍"
+    },
+    {
+      "id": "2026-12-27-fussball-sonne",
+      "type": "video",
+      "video_id": "football",
+      "duration": 29.4,
+      "date": "2026-12-27",
+      "weekday": "So",
+      "time": "18:00",
+      "topic": "Wenn die Sonne ein Fußball wäre (Maßstabsmodell)",
+      "status": "wartet",
+      "caption": "Wir schrumpfen das Sonnensystem, bis die Sonne so groß ist wie ein Fußball ⚽ Dann wäre die Erde ein Stecknadelkopf, knapp 24 Meter entfernt. Jupiter wäre eine Kirsche in 123 Metern Abstand, Neptun eine Erbse gut 700 Meter weit weg. Und der nächste Stern? So weit entfernt wie New York von Berlin. Dazwischen: fast nur leerer Raum ✨ Hättest du das gedacht?\n\nQuellen: NASA Planetary Fact Sheet, NASA, IFAB; Maßstab selbst berechnet",
+      "hashtags": [
+        "#sonnensystem",
+        "#weltall",
+        "#astronomie",
+        "#wissen",
+        "#allwissen"
+      ],
+      "sources": [
+        "NASA Planetary Fact Sheet: Durchmesser Erde 12.756 km, Jupiter 142.984 km, Neptun 49.528 km; mittlerer Sonnenabstand 149,6 / 778,5 / 4.515 Mio. km",
+        "NASA NSSDC: Sonnendurchmesser 1.392.000 km",
+        "NASA: Proxima Centauri 4,25 Lichtjahre entfernt; 1 Lichtjahr = 9,46 Billionen km",
+        "IFAB Fußballregeln (Regel 2): Umfang des Balls 68–70 cm, also rund 22 cm Durchmesser",
+        "Eigene Berechnung: Maßstab 22 cm : 1.392.000 km = 1 : 6,3 Mrd. → Erde 2 mm in 23,6 m, Jupiter 2,3 cm in 123 m, Neptun 8 mm in 714 m, Proxima Centauri in 6.355 km; Berlin–New York 6.385 km Luftlinie"
+      ],
+      "tiktok_title": "Wenn die Sonne ein Fußball wäre ⚽"
     }
   ],
   "metricool_blog_id": 9099049,
